@@ -5,117 +5,161 @@
 <title>Thiệp tri ân – mẫu VietinBank</title>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif:ital,wght@0,600;0,800;1,500;1,600&display=swap&subset=vietnamese" rel="stylesheet">
 <style>
-  :root{ --blue:#005991; --navy:#061F45; --red:#E0195A; --ice:#CFE6FF; }
+  /* Theme chosen with ?theme=a | b | c  (a: Bình minh, b: Sóng lụa, c: Hoa đăng) */
+  :root{ --blue:#005991; --navy:#0B2E5C; --red:#D8124A; --sky:#1E8BD6; --muted:#4A5A70; }
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:#222}
-  .card{width:900px;height:1350px;position:relative;overflow:hidden;color:#fff;
-    font-family:'Be Vietnam Pro',sans-serif;
-    background:
-      radial-gradient(700px 500px at 80% 12%, rgba(40,140,230,.45), transparent 70%),
-      radial-gradient(900px 520px at 50% 108%, rgba(224,25,90,.55), transparent 65%),
-      linear-gradient(180deg,#04183A 0%, #0A3470 48%, #0B3A7A 70%, #2A1E5A 100%);}
-  /* subtle grid of light specks */
-  .specks{position:absolute;inset:0;opacity:.55}
+  body{background:#ccc}
+  .card{width:900px;height:1350px;position:relative;overflow:hidden;color:var(--navy);
+    font-family:'Be Vietnam Pro',sans-serif;background:#fff}
+  .bg{position:absolute;inset:0}
 
-  header{position:absolute;top:40px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center}
-  .badge{background:#fff;border-radius:14px;padding:12px 20px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-  .badge img{height:44px;display:block}
-  .doc{font-size:14px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--ice);
-    border:1px solid rgba(207,230,255,.45);padding:10px 18px;border-radius:40px}
+  header{position:absolute;top:44px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;z-index:2}
+  header img{height:56px;display:block}
+  .doc{font-size:14px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--blue);
+    border:1.5px solid var(--blue);padding:10px 18px;border-radius:40px;background:rgba(255,255,255,.6)}
 
-  .hero{position:absolute;top:150px;left:0;right:0;text-align:center}
-  .thanks{font-family:'Noto Serif',serif;font-style:italic;font-weight:500;font-size:64px;color:var(--ice);line-height:1}
-  .name{font-weight:800;font-size:48px;letter-spacing:1px;margin-top:14px;text-transform:uppercase;line-height:1.3;color:#fff}
-  .rule{width:120px;height:3px;margin:22px auto 0;background:linear-gradient(90deg,transparent,var(--red),transparent)}
+  .content{position:absolute;inset:0;z-index:2}
+  .hero{position:absolute;top:160px;left:0;right:0;text-align:center}
+  .thanks{font-family:'Noto Serif',serif;font-style:italic;font-weight:500;font-size:64px;color:var(--red);line-height:1}
+  .name{font-weight:800;font-size:48px;letter-spacing:.5px;margin-top:14px;text-transform:uppercase;line-height:1.3;color:var(--navy)}
+  .rule{width:120px;height:3px;margin:20px auto 0;background:linear-gradient(90deg,transparent,var(--red),transparent)}
 
-  .years{position:absolute;top:350px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:26px}
-  .years .l, .years .r{font-weight:800;text-transform:uppercase;letter-spacing:1px;line-height:1.4}
-  .years .l{text-align:right;font-size:30px}
-  .years .l small, .years .r small{display:block;font-size:18px;font-weight:600;letter-spacing:4px;color:var(--ice);opacity:.85}
-  .years .r{text-align:left;font-size:30px}
-  .num{font-family:'Noto Serif',serif;font-weight:800;font-size:200px;line-height:.85;
-    color:#BFE0FF;text-shadow:0 0 40px rgba(120,190,255,.6)}
-  .years .r b{color:#FF6F95}
+  .years{position:absolute;top:352px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:26px}
+  .years .l,.years .r{font-weight:800;text-transform:uppercase;letter-spacing:.5px;line-height:1.4;font-size:30px;color:var(--navy)}
+  .years .l{text-align:right}
+  .years small{display:block;font-size:18px;font-weight:600;letter-spacing:4px;color:var(--muted)}
+  .years .r b{color:var(--red)}
+  .num{font-family:'Noto Serif',serif;font-weight:800;font-size:200px;line-height:.85;color:var(--blue)}
 
-  .letter{position:absolute;top:585px;left:84px;right:84px;font-size:20px;line-height:1.68;color:#EAF3FF}
-  .letter .hi{font-family:'Noto Serif',serif;font-style:italic;font-weight:600;font-size:23px;color:#fff;margin-bottom:12px}
+  .letter{position:absolute;top:590px;left:84px;right:84px;font-size:20px;line-height:1.68;color:#253246}
+  .letter .hi{font-family:'Noto Serif',serif;font-style:italic;font-weight:600;font-size:23px;color:var(--navy);margin-bottom:12px}
   .letter p+p{margin-top:12px}
-  .letter strong{color:#fff}
+  .letter strong{color:var(--navy)}
 
   .sign{position:absolute;top:985px;right:84px;width:360px;text-align:center}
-  .sign .date{font-style:italic;font-size:16px;color:var(--ice);opacity:.85}
+  .sign .date{font-style:italic;font-size:16px;color:var(--muted)}
   .sign .role{font-size:18px;font-weight:700;letter-spacing:1.5px;margin-top:8px;text-transform:uppercase}
   .sign .space{height:70px}
   .sign .who{font-family:'Noto Serif',serif;font-size:24px;font-weight:600}
 
-  .horizon{position:absolute;left:0;right:0;bottom:0;height:300px}
-  .foot{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:15px;letter-spacing:.3px;color:#fff;opacity:.85}
+  .foot{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:15px;letter-spacing:.3px;font-weight:600;color:#fff}
+
+  /* ---------- Theme A: Bình minh — trời xanh sáng, nắng sớm hồng đào, mây trắng ---------- */
+  .a .bg{background:
+      radial-gradient(800px 420px at 50% 100%, #FFD9C7 0%, transparent 70%),
+      linear-gradient(180deg,#DDF0FF 0%,#F4FAFF 38%,#FFFFFF 60%,#FFEFE8 100%)}
+  /* ---------- Theme B: Sóng lụa — nền trắng, dải lụa xanh–đỏ uốn lượn ---------- */
+  .b .bg{background:linear-gradient(180deg,#F3F9FF,#FFFFFF 45%,#F6FAFF)}
+  /* ---------- Theme C: Hoa đăng — nền xanh nhạt, bokeh & hoa giấy tươi vui ---------- */
+  .c .bg{background:
+      radial-gradient(600px 500px at 0% 0%, #CFE9FF, transparent 70%),
+      radial-gradient(600px 500px at 100% 30%, #FFE1EA, transparent 70%),
+      linear-gradient(180deg,#EEF7FF,#FFFFFF 55%,#EAF4FF)}
+  .b header{top:76px}
+  .c .num{color:var(--red)}
+  .c .thanks{color:var(--blue)}
 </style>
 </head>
 <body>
-<div class="card">
-  <svg class="specks" id="specks" viewBox="0 0 900 1350"></svg>
+<div class="card" id="card">
+  <svg class="bg" id="bg" viewBox="0 0 900 1350" preserveAspectRatio="none"></svg>
 
   <header>
-    <div class="badge"><img src="logo-vietinbank.png" alt="VietinBank"></div>
+    <img src="logo-vietinbank.png" alt="VietinBank">
     <div class="doc">Thư tri ân</div>
   </header>
 
-  <div class="hero">
-    <div class="thanks">Cảm ơn</div>
-    <div class="name">Anh Nguyễn Văn A</div>
-    <div class="rule"></div>
-  </div>
+  <div class="content">
+    <div class="hero">
+      <div class="thanks">Cảm ơn</div>
+      <div class="name">Anh Nguyễn Văn A</div>
+      <div class="rule"></div>
+    </div>
 
-  <div class="years">
-    <div class="l"><small>đã gắn bó</small>cùng<br>VietinBank</div>
-    <div class="num">12</div>
-    <div class="r"><small>tròn</small><b>năm</b><br>đồng hành</div>
-  </div>
+    <div class="years">
+      <div class="l"><small>đã gắn bó</small>cùng<br>VietinBank</div>
+      <div class="num">12</div>
+      <div class="r"><small>tròn</small><b>năm</b><br>đồng hành</div>
+    </div>
 
-  <div class="letter">
-    <div class="hi">Thân gửi Anh Nguyễn Văn A,</div>
-    <p>Hôm nay là cột mốc ý nghĩa — tròn <strong>12 năm</strong> Anh trở thành một phần của đại gia đình VietinBank. Mười hai năm, bao nhiêu mùa chỉ tiêu, bao nhiêu khách hàng được phục vụ tận tâm, đều có dấu ấn của Anh.</p>
-    <p>Thay mặt Ban Giám đốc, tôi trân trọng cảm ơn Anh vì sự tin tưởng, trách nhiệm và những đóng góp bền bỉ. Kính chúc Anh và gia đình luôn mạnh khỏe, hạnh phúc, và tiếp tục cùng Chi nhánh viết thêm những chặng đường rực rỡ.</p>
-  </div>
+    <div class="letter">
+      <div class="hi">Thân gửi Anh Nguyễn Văn A,</div>
+      <p>Hôm nay là cột mốc ý nghĩa — tròn <strong>12 năm</strong> Anh trở thành một phần của đại gia đình VietinBank. Mười hai năm, bao nhiêu mùa chỉ tiêu, bao nhiêu khách hàng được phục vụ tận tâm, đều có dấu ấn của Anh.</p>
+      <p>Thay mặt Ban Giám đốc, tôi trân trọng cảm ơn Anh vì sự tin tưởng, trách nhiệm và những đóng góp bền bỉ. Kính chúc Anh và gia đình luôn mạnh khỏe, hạnh phúc, và tiếp tục cùng Chi nhánh viết thêm những chặng đường rực rỡ.</p>
+    </div>
 
-  <div class="sign">
-    <div class="date">Ngày 20 tháng 12 năm 2026</div>
-    <div class="role">Giám đốc Chi nhánh</div>
-    <div class="space"></div>
-    <div class="who">Nguyễn Văn B</div>
-  </div>
+    <div class="sign">
+      <div class="date">Ngày 20 tháng 12 năm 2026</div>
+      <div class="role">Giám đốc Chi nhánh</div>
+      <div class="space"></div>
+      <div class="who">Nguyễn Văn B</div>
+    </div>
 
-  <svg class="horizon" viewBox="0 0 900 300" preserveAspectRatio="none">
-    <defs>
-      <linearGradient id="a1" x1="0" x2="1"><stop offset="0" stop-color="#3E86D8" stop-opacity="0"/><stop offset=".5" stop-color="#9CCBFF"/><stop offset="1" stop-color="#3E86D8" stop-opacity="0"/></linearGradient>
-      <linearGradient id="a2" x1="0" x2="1"><stop offset="0" stop-color="#E0195A" stop-opacity="0"/><stop offset=".55" stop-color="#FF6F95"/><stop offset="1" stop-color="#E0195A" stop-opacity="0"/></linearGradient>
-      <linearGradient id="earth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A2A5E"/><stop offset="1" stop-color="#04122C"/></linearGradient>
-      <filter id="bl"><feGaussianBlur stdDeviation="6"/></filter>
-    </defs>
-    <path d="M-50 210 Q450 110 950 210" stroke="url(#a2)" stroke-width="14" fill="none" filter="url(#bl)" opacity=".9"/>
-    <path d="M-50 200 Q450 70 950 175" stroke="url(#a1)" stroke-width="2" fill="none" opacity=".9"/>
-    <path d="M-50 225 Q450 95 950 215" stroke="url(#a2)" stroke-width="2.5" fill="none"/>
-    <path d="M-50 240 Q450 140 950 235" stroke="url(#a1)" stroke-width="1.5" fill="none" opacity=".7"/>
-    <path d="M-50 232 Q450 118 950 228 L950 300 L-50 300Z" fill="url(#earth)"/>
-  </svg>
-  <div class="foot">Ngân hàng TMCP Công Thương Việt Nam · Chi nhánh ……………</div>
+    <div class="foot">Ngân hàng TMCP Công Thương Việt Nam · Chi nhánh ……………</div>
+  </div>
 </div>
 
 <script>
-// soft light specks, denser near top
-const s = document.getElementById('specks'); let seed = 11;
-const r = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-let h = '';
-for (let i = 0; i < 240; i++) {
-  const x = r() * 900, y = Math.pow(r(), 1.6) * 1050; if (y > 190 && y < 960 && x > 120 && x < 800) { r(); r(); continue; } const rad = r() < .9 ? r() * 1.2 + .3 : r() * 2 + 1.2;
-  h += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad.toFixed(2)}" fill="#fff" opacity="${(.25 + r() * .6).toFixed(2)}"/>`;
-}
-// two light streaks
-h += `<defs><linearGradient id="st" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".8"/></linearGradient></defs>
-<line x1="660" y1="250" x2="840" y2="140" stroke="url(#st)" stroke-width="2"/>
-<line x1="40" y1="1010" x2="180" y2="920" stroke="url(#st)" stroke-width="1.5"/>`;
-s.innerHTML = h;
+const theme = new URLSearchParams(location.search).get('theme') || 'a';
+document.getElementById('card').classList.add(theme);
+const bg = document.getElementById('bg');
+let seed = 23; const r = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+const art = {
+  // Sunrise: soft rays from bottom centre, layered clouds, blue/red band at the bottom
+  a() {
+    let h = `<defs>
+      <radialGradient id="sun" cx="50%" cy="100%" r="60%"><stop offset="0" stop-color="#FFB59A" stop-opacity=".9"/><stop offset="1" stop-color="#FFB59A" stop-opacity="0"/></radialGradient>
+      <linearGradient id="ray" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFF" stop-opacity=".8"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>
+      <linearGradient id="band" x1="0" x2="1"><stop offset="0" stop-color="#005991"/><stop offset=".72" stop-color="#1E8BD6"/><stop offset=".72" stop-color="#D8124A"/><stop offset="1" stop-color="#E8436F"/></linearGradient>
+    </defs>
+    <ellipse cx="450" cy="1350" rx="620" ry="330" fill="url(#sun)"/>`;
+    for (let i = 0; i < 11; i++) {
+      const a = (-160 + i * 14) * Math.PI / 180, L = 1100;
+      const x = 450 + Math.cos(a) * L, y = 1270 + Math.sin(a) * L, w = 22;
+      h += `<polygon points="450,1270 ${x - w},${y} ${x + w},${y}" fill="url(#ray)" opacity=".35"/>`;
+    }
+    const cloud = (cx, cy, s, o) => {
+      let c = '';
+      [[0,0,60],[55,-18,52],[110,0,46],[-55,8,40],[160,12,34]].forEach(([dx,dy,rr]) => c += `<circle cx="${cx+dx*s}" cy="${cy+dy*s}" r="${rr*s}"/>`);
+      return `<g fill="#fff" opacity="${o}">${c}<rect x="${cx-90*s}" y="${cy}" width="${280*s}" height="${50*s}"/></g>`;
+    };
+    h += cloud(60, 1235, 1.3, .95) + cloud(560, 1250, 1.5, .95) + cloud(300, 1275, 1.2, 1) + cloud(700, 300, .6, .7) + cloud(40, 520, .5, .6);
+    h += `<path d="M0 1350 L0 1295 Q450 1255 900 1295 L900 1350Z" fill="url(#band)"/>`;
+    return h;
+  },
+  // Silk ribbons in brand colours sweeping across the top and bottom
+  b() {
+    const ribbon = (y, amp, col, op, w) => `<path d="M-50 ${y} C 200 ${y-amp}, 500 ${y+amp}, 950 ${y-amp*.6}" stroke="${col}" stroke-width="${w}" fill="none" opacity="${op}" stroke-linecap="round"/>`;
+    let h = '';
+    for (let i = 0; i < 9; i++) h += ribbon(-24 + i * 6, 40, i < 6 ? '#1E8BD6' : '#D8124A', .12 + i * .05, 3);
+    h += `<path d="M0 0 L900 0 L900 38 C 600 78, 300 8, 0 48Z" fill="#005991"/>`;
+    h += `<path d="M600 0 L900 0 L900 30 C 800 44, 700 24, 600 0Z" fill="#D8124A"/>`;
+    for (let i = 0; i < 10; i++) h += ribbon(1215 + i * 9, 60, i > 6 ? '#D8124A' : '#1E8BD6', .1 + i * .06, 3);
+    h += `<path d="M0 1350 L0 1270 C 300 1320, 600 1220, 900 1280 L900 1350Z" fill="#005991"/>`;
+    h += `<path d="M620 1350 C 720 1300, 820 1285, 900 1290 L900 1350Z" fill="#D8124A"/>`;
+    return h;
+  },
+  // Festive: bokeh circles and paper confetti in blue / red palette
+  c() {
+    let h = '';
+    for (let i = 0; i < 26; i++) {
+      const side = r() < .5, x = side ? r() * 90 : 810 + r() * 90, y = r() < .6 ? 130 + r() * 420 : 1050 + r() * 220, rr = 8 + r() * 30;
+      h += `<circle cx="${x}" cy="${y}" r="${rr}" fill="${r() < .6 ? '#1E8BD6' : '#E8436F'}" opacity="${(.08 + r() * .14).toFixed(2)}"/>`;
+    }
+    const cols = ['#005991', '#1E8BD6', '#D8124A', '#E8436F', '#7CC3F5'];
+    for (let i = 0; i < 260; i++) {
+      const x = r() * 900, y = r() < .55 ? 120 + r() * 460 : 1080 + r() * 190;
+      if (x > 75 && x < 825 && !(y > 1080 && x < 470)) continue;
+      const w = 6 + r() * 10, hgt = 3 + r() * 5, rot = r() * 180;
+      h += `<rect x="${x}" y="${y}" width="${w}" height="${hgt}" rx="1.5" fill="${cols[Math.floor(r() * cols.length)]}" transform="rotate(${rot} ${x} ${y})" opacity=".85"/>`;
+    }
+    h += `<path d="M0 1350 L0 1290 Q450 1250 900 1290 L900 1350Z" fill="#005991"/>`;
+    h += `<path d="M0 1290 Q450 1250 900 1290" stroke="#D8124A" stroke-width="5" fill="none"/>`;
+    return h;
+  }
+};
+bg.innerHTML = (art[theme] || art.a)();
 </script>
 </body>
 </html>
