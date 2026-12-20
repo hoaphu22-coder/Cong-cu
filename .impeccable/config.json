@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "thiep-vietinbank/thiep.html"
+        ],
+        "createdAt": "2026-12-20T23:46:49.480Z",
+        "reason": "Card children are absolutely positioned 64-96px from edges; stat cells have 16px vertical padding and centered text away from dividers. Verified in render."
+      }
+    ]
+  }
+}
