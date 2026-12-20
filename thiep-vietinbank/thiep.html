@@ -3,176 +3,114 @@
 <head>
 <meta charset="utf-8">
 <title>Thiệp tri ân – mẫu VietinBank</title>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Dancing+Script:wght@600;700&display=swap&subset=vietnamese" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,500;0,700;0,800;1,500&display=swap&subset=vietnamese" rel="stylesheet">
 <style>
   :root{
-    --blue:#004B8D; --blue-d:#002B55; --blue-l:#1E78C8;
-    --red:#D8232A; --ivory:#FBF7F0; --ink:#1F2A3A; --gold:#C9A45C;
+    --blue:#005991; --navy:#0B2E5C; --red:#D8124A; --paper:#FCFBF8; --ink:#25303F; --muted:#5B6675;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:#ddd}
-  .card{
-    width:900px;height:1350px;position:relative;overflow:hidden;
-    background:var(--ivory);font-family:'Be Vietnam Pro',sans-serif;color:var(--ink);
-  }
-  /* paper grain */
+  .card{width:900px;height:1350px;position:relative;overflow:hidden;background:var(--paper);
+    font-family:'Be Vietnam Pro',sans-serif;color:var(--ink)}
   .card::before{content:"";position:absolute;inset:0;
-    background:
-      radial-gradient(1200px 700px at 50% -10%, rgba(30,120,200,.10), transparent 60%),
-      radial-gradient(600px 400px at 110% 100%, rgba(216,35,42,.08), transparent 60%);
-  }
-  /* left ribbon */
-  .ribbon{position:absolute;left:0;top:0;bottom:0;width:14px;
-    background:linear-gradient(var(--blue) 0 72%, var(--red) 72% 100%);}
+    background:radial-gradient(900px 520px at 85% 32%, rgba(0,89,145,.07), transparent 70%)}
+  .topbar{position:absolute;top:0;left:0;right:0;height:8px;
+    background:linear-gradient(90deg,var(--blue) 0 78%,var(--red) 78% 100%)}
 
-  header{position:absolute;top:44px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center}
-  .logo{display:flex;align-items:center;gap:12px}
-  .mark{width:42px;height:42px;border-radius:50%;
-    background:conic-gradient(var(--red) 0 25%, var(--blue) 25% 100%);
-    position:relative}
-  .mark::after{content:"";position:absolute;inset:11px;border-radius:50%;background:var(--ivory)}
-  .word{font-weight:800;font-size:30px;letter-spacing:-.5px;color:var(--blue)}
-  .word b{color:var(--red);font-weight:800}
-  .tag{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--blue);
-    border:1.5px solid var(--blue);padding:8px 14px;border-radius:40px;font-weight:600}
+  header{position:absolute;top:52px;left:90px;right:90px;display:flex;justify-content:space-between;align-items:center}
+  header img{height:58px;display:block}
+  .doc{font-size:15px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted)}
 
-  .rings{position:absolute;top:96px;left:50%;transform:translateX(-50%);width:600px;height:600px}
-  .center{position:absolute;top:96px;left:50%;transform:translateX(-50%);width:600px;height:600px;
-    display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}
-  .num{font-family:'Playfair Display',serif;font-weight:800;font-size:122px;line-height:.9;color:var(--blue-d)}
-  .numlbl{font-size:14px;letter-spacing:6px;font-weight:700;color:var(--red);margin-top:6px}
+  .head{position:absolute;top:168px;left:90px;right:90px}
+  .eyebrow{font-size:17px;font-weight:700;letter-spacing:3.5px;color:var(--red);text-transform:uppercase}
+  .greet{font-family:'Noto Serif',serif;font-size:36px;font-weight:500;color:var(--navy);margin-top:18px}
+  .name{font-family:'Noto Serif',serif;font-size:62px;font-weight:800;color:var(--navy);line-height:1.1;letter-spacing:-.5px}
 
-  .title{position:absolute;top:700px;left:0;right:0;text-align:center}
-  .thanks{font-family:'Dancing Script',cursive;font-size:64px;color:var(--red);line-height:1}
-  .name{font-size:44px;font-weight:800;color:var(--blue-d);letter-spacing:-.5px;margin-top:4px}
-  .sub{font-family:'Playfair Display',serif;font-style:italic;font-size:21px;color:var(--blue);margin-top:10px}
+  .growth{position:absolute;top:372px;left:90px;right:90px;height:270px;display:flex;align-items:flex-end;gap:34px}
+  .big{flex:none;width:230px;padding-bottom:6px}
+  .big .n{font-family:'Noto Serif',serif;font-weight:800;font-size:190px;line-height:.82;color:var(--blue)}
+  .big .u{font-size:19px;font-weight:600;color:var(--navy);margin-top:16px;letter-spacing:.5px}
+  .chart{flex:1;position:relative;height:100%}
+  .chart svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+  .caption{position:absolute;top:668px;left:90px;right:90px;font-family:'Noto Serif',serif;font-style:italic;
+    font-size:20px;color:var(--blue);padding-top:16px;border-top:1.5px solid rgba(0,89,145,.2)}
 
-  .letter{position:absolute;top:885px;left:96px;right:96px;font-size:17px;line-height:1.7;color:#2c3747}
-  .letter p+p{margin-top:12px}
-  .letter strong{color:var(--blue-d)}
+  .letter{position:absolute;top:740px;left:90px;right:90px;font-size:20px;line-height:1.7}
+  .letter p+p{margin-top:14px}
+  .letter strong{color:var(--navy)}
 
-  .stats{position:absolute;top:1098px;left:96px;right:96px;display:flex;
-    border-top:1.5px solid rgba(0,75,141,.25);border-bottom:1.5px solid rgba(0,75,141,.25)}
-  .stat{flex:1;text-align:center;padding:16px 0}
-  .stat+.stat{border-left:1.5px solid rgba(0,75,141,.25)}
-  .stat .v{font-family:'Playfair Display',serif;font-weight:800;font-size:32px;color:var(--blue-d)}
-  .stat .v.r{color:var(--red)}
-  .stat .l{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#5a6575;margin-top:2px;font-weight:600}
+  .sign{position:absolute;top:1050px;right:90px;width:380px;text-align:center}
+  .sign .date{font-style:italic;font-size:17px;color:var(--muted)}
+  .sign .role{font-size:18px;font-weight:700;letter-spacing:1.5px;color:var(--navy);margin-top:10px;text-transform:uppercase}
+  .sign .space{height:78px}
+  .sign .who{font-family:'Noto Serif',serif;font-size:24px;font-weight:700;color:var(--navy)}
 
-  footer{position:absolute;bottom:0;left:0;right:0;height:120px;background:var(--blue-d);
-    display:flex;align-items:center;justify-content:space-between;padding:0 64px 0 78px;color:#fff}
-  footer::before{content:"";position:absolute;top:-30px;left:0;right:0;height:31px;
-    background:var(--blue-d);clip-path:ellipse(70% 100% at 50% 100%)}
-  .sign{font-size:13px;line-height:1.6;opacity:.85}
-  .sign em{font-style:italic;opacity:.8}
-  .sign b{font-weight:700;opacity:1}
-  .hash{text-align:right}
-  .hash .h{font-weight:800;font-size:20px}
-  .hash .h span{color:#FF5A5F}
-  .hash .s{font-family:'Playfair Display',serif;font-style:italic;font-size:15px;opacity:.8;margin-top:2px}
+  footer{position:absolute;bottom:0;left:0;right:0;height:78px;background:var(--navy);color:#fff;
+    display:flex;align-items:center;justify-content:space-between;padding:0 90px;font-size:16px}
+  footer b{font-weight:600}
+  footer span{opacity:.75}
+  footer::after{content:"";position:absolute;right:0;top:0;bottom:0;width:22%;background:var(--red);
+    clip-path:polygon(18% 0,100% 0,100% 100%,0 100%);z-index:0}
+  footer>*{position:relative;z-index:1}
 </style>
 </head>
 <body>
 <div class="card">
-  <div class="ribbon"></div>
+  <div class="topbar"></div>
 
   <header>
-    <div class="logo"><div class="mark"></div><div class="word">Vietin<b>Bank</b></div></div>
-    <div class="tag">Thư tri ân · 2026</div>
+    <img src="logo-vietinbank.png" alt="VietinBank">
+    <div class="doc">Thư cảm ơn</div>
   </header>
 
-  <svg class="rings" id="rings" viewBox="-345 -345 690 690" style="overflow:visible"></svg>
-  <div class="center">
-    <div class="num">12</div>
-    <div class="numlbl">VÒNG NĂM</div>
+  <div class="head">
+    <div class="eyebrow">Kỷ niệm 12 năm gắn bó</div>
+    <div class="greet">Cảm ơn Anh</div>
+    <div class="name">Nguyễn Văn A</div>
   </div>
 
-  <div class="title">
-    <div class="thanks">Cảm ơn</div>
-    <div class="name">Anh Nguyễn Văn A</div>
-    <div class="sub">— mười hai vòng năm, một gốc rễ VietinBank —</div>
+  <div class="growth">
+    <div class="big"><div class="n">12</div><div class="u">năm đồng hành<br>cùng VietinBank</div></div>
+    <div class="chart"><svg id="chart"></svg></div>
   </div>
+  <div class="caption">Mỗi năm một bậc tiến — mười hai bậc trưởng thành cùng nhau.</div>
 
   <div class="letter">
-    <p>Như thân cây lớn lên qua từng vòng năm, mỗi năm Anh gắn bó lại để lại một dấu ấn bền bỉ trong sự phát triển của VietinBank. Hôm nay, chúng ta cùng đánh dấu <strong>tròn 12 năm</strong> Anh là một phần của ngôi nhà chung.</p>
-    <p>Cảm ơn Anh vì sự tận tâm, những đóng góp thầm lặng và niềm tin đã cùng Ngân hàng đi qua bao mùa thử thách. Chúc Anh luôn mạnh khỏe, hạnh phúc — và tiếp tục cùng VietinBank vươn những tán xanh mới.</p>
+    <p>Hôm nay đánh dấu <strong>tròn 12 năm</strong> Anh là thành viên của đại gia đình VietinBank. Mỗi năm qua là một bậc tiến vững chắc — của riêng Anh và của cả tập thể Chi nhánh.</p>
+    <p>Thay mặt Ban Giám đốc, tôi trân trọng cảm ơn Anh vì sự tận tâm, trách nhiệm và những đóng góp bền bỉ trong suốt chặng đường vừa qua. Kính chúc Anh và gia đình luôn mạnh khỏe, hạnh phúc và tiếp tục gặt hái nhiều thành công mới.</p>
   </div>
 
-  <div class="stats">
-    <div class="stat"><div class="v">4.383</div><div class="l">ngày đồng hành</div></div>
-    <div class="stat"><div class="v r">12</div><div class="l">mùa xuân sum vầy</div></div>
-    <div class="stat"><div class="v">1</div><div class="l">mái nhà chung</div></div>
+  <div class="sign">
+    <div class="date">Ngày 20 tháng 12 năm 2026</div>
+    <div class="role">Giám đốc Chi nhánh</div>
+    <div class="space"></div>
+    <div class="who">Nguyễn Văn B</div>
   </div>
 
   <footer>
-    <div class="sign"><em>Trân trọng,</em><br><b>Ban Lãnh đạo &amp; Khối Nhân sự</b><br>Ngân hàng TMCP Công Thương Việt Nam</div>
-    <div class="hash"><div class="h">#VietinBank<span>CùngBạnVươnXa</span></div><div class="s">Nâng giá trị cuộc sống</div></div>
+    <div><b>Ngân hàng TMCP Công Thương Việt Nam</b> <span>· Chi nhánh ……………</span></div>
   </footer>
 </div>
 
 <script>
-// Tree-ring rendering: 12 wobbly concentric rings, year labels, glowing outer ring
-const svg = document.getElementById('rings');
+// 12 ascending steps: one per year, last one highlighted
+const svg = document.getElementById('chart');
 const NS = 'http://www.w3.org/2000/svg';
-const el = (t, a) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
-let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-
-const defs = el('defs', {});
-defs.innerHTML = `
-  <radialGradient id="core" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#FFFFFF"/><stop offset="70%" stop-color="#EEF4FB"/><stop offset="100%" stop-color="#DCE9F6"/>
-  </radialGradient>
-  <filter id="glow"><feGaussianBlur stdDeviation="4"/></filter>`;
-svg.appendChild(defs);
-
-const R0 = 112, STEP = 14.5, N = 12;
-function ringPath(r, amp, phase) {
-  let d = '';
-  for (let i = 0; i <= 180; i++) {
-    const a = (i / 180) * Math.PI * 2;
-    const rr = r + amp * (Math.sin(a * 3 + phase) * .6 + Math.sin(a * 5 + phase * 2) * .4);
-    d += (i ? 'L' : 'M') + (rr * Math.cos(a)).toFixed(2) + ' ' + (rr * Math.sin(a)).toFixed(2);
-  }
-  return d + 'Z';
+const el = (t, a, txt) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (txt) e.textContent = txt; svg.appendChild(e); return e; };
+const W = svg.clientWidth, H = svg.clientHeight, N = 12, gap = 9, base = H - 30;
+const bw = (W - gap * (N - 1)) / N;
+svg.innerHTML = `<defs><linearGradient id="g" x1="0" y1="1" x2="0" y2="0">
+  <stop offset="0" stop-color="#005991" stop-opacity=".55"/><stop offset="1" stop-color="#005991"/></linearGradient></defs>`;
+el('line', { x1: 0, x2: W, y1: base, y2: base, stroke: '#0B2E5C', 'stroke-width': 1.5, opacity: .35 });
+for (let i = 0; i < N; i++) {
+  const h = 34 + (i / (N - 1)) * (base - 70), x = i * (bw + gap), last = i === N - 1;
+  el('rect', { x, y: base - h, width: bw, height: h, rx: 3, fill: last ? '#D8124A' : 'url(#g)', opacity: last ? 1 : .35 + i * .06 });
 }
-svg.appendChild(el('circle', { r: R0 + STEP * N + 18, fill: 'url(#core)' }));
-for (let i = N; i >= 1; i--) {
-  const r = R0 + STEP * i, last = i === N;
-  const p = ringPath(r, 1.6 + rnd() * 1.8, rnd() * 6);
-  if (last) svg.appendChild(el('path', { d: p, fill: 'none', stroke: '#D8232A', 'stroke-width': 6, opacity: .35, filter: 'url(#glow)' }));
-  svg.appendChild(el('path', {
-    d: p, fill: 'none',
-    stroke: last ? '#D8232A' : (i % 3 === 0 ? '#004B8D' : '#1E78C8'),
-    'stroke-width': last ? 3 : (i % 3 === 0 ? 1.8 : 1.1),
-    opacity: last ? 1 : .35 + i * .045
-  }));
-}
-// inner core
-svg.appendChild(el('circle', { r: R0 + 4, fill: '#FFFFFF', stroke: '#004B8D', 'stroke-width': 1, opacity: .9 }));
-
-// year ticks along a sweep from bottom-left to top-right
-for (let i = 1; i <= N; i++) {
-  const r = R0 + STEP * i, ang = (-150 + i * 10) * Math.PI / 180;
-  const x = r * Math.cos(ang), y = r * Math.sin(ang), last = i === N;
-  svg.appendChild(el('circle', { cx: x, cy: y, r: last ? 6 : 3, fill: last ? '#D8232A' : '#004B8D' }));
-}
-// labels: start and today
-const lab = (txt, x, y, col, anchor, w) => {
-  const t = el('text', { x, y, fill: col, 'font-size': 13, 'font-weight': w || 700, 'text-anchor': anchor, 'font-family': 'Be Vietnam Pro', 'letter-spacing': 1.5 });
-  t.textContent = txt; svg.appendChild(t);
-};
-{ const r = R0 + STEP, a = -140 * Math.PI / 180; lab('2014', r * Math.cos(a) - 8, r * Math.sin(a) - 8, '#004B8D', 'end'); }
-{ const r = R0 + STEP * N, a = -30 * Math.PI / 180; lab('2026 · HÔM NAY', r * Math.cos(a) + 14, r * Math.sin(a) - 6, '#D8232A', 'start', 800); }
-
-// small leaves sprouting on the outer ring (growth motif)
-const leaf = (ang, s, col) => {
-  const r = R0 + STEP * N + 4, a = ang * Math.PI / 180;
-  const g = el('g', { transform: `translate(${r * Math.cos(a)},${r * Math.sin(a)}) rotate(${ang + 90}) scale(${s})` });
-  g.appendChild(el('path', { d: 'M0 0 C -10 -10 -10 -26 0 -36 C 10 -26 10 -10 0 0Z', fill: col }));
-  g.appendChild(el('path', { d: 'M0 -2 L0 -32', stroke: '#fff', 'stroke-width': 1.2, opacity: .6 }));
-  svg.appendChild(g);
-};
-leaf(-72, .9, '#004B8D'); leaf(-58, .65, '#1E78C8'); leaf(-84, .6, '#D8232A');
+el('text', { x: 0, y: H - 4, fill: '#5B6675', 'font-size': 16, 'font-weight': 600, 'font-family': 'Be Vietnam Pro' }, '2014');
+el('text', { x: W, y: H - 4, fill: '#D8124A', 'font-size': 16, 'font-weight': 700, 'text-anchor': 'end', 'font-family': 'Be Vietnam Pro' }, '2026');
+const lx = W - bw / 2, ly = base - (34 + (base - 70)) - 14;
+el('circle', { cx: lx, cy: ly, r: 5, fill: '#D8124A' });
+el('text', { x: lx - 14, y: ly + 6, fill: '#D8124A', 'font-size': 16, 'font-weight': 700, 'text-anchor': 'end', 'font-family': 'Be Vietnam Pro' }, 'Hôm nay');
 </script>
 </body>
 </html>
