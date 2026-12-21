@@ -93,9 +93,9 @@ let h = `<defs>
   <radialGradient id="sun" cx="50%" cy="100%" r="60%"><stop offset="0" stop-color="#FFB59A" stop-opacity=".9"/><stop offset="1" stop-color="#FFB59A" stop-opacity="0"/></radialGradient>
   <linearGradient id="ray" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFF" stop-opacity=".8"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>
   <linearGradient id="band" x1="0" x2="1"><stop offset="0" stop-color="#005991"/><stop offset=".72" stop-color="#1E8BD6"/><stop offset=".72" stop-color="#D8124A"/><stop offset="1" stop-color="#E8436F"/></linearGradient>
-  <linearGradient id="fadeG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".35" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
+  <linearGradient id="fadeG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".14" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
   <mask id="fade"><rect x="0" y="960" width="900" height="390" fill="url(#fadeG)"/></mask>
-  <filter id="soft"><feGaussianBlur stdDeviation=".7"/></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation=".3"/></filter>
 </defs>
 <ellipse cx="450" cy="1350" rx="620" ry="330" fill="url(#sun)"/>`;
 for (let i = 0; i < 11; i++) {
@@ -139,25 +139,39 @@ d += `<rect x="${px + 14}" y="${py + 150}" width="26" height="26" rx="6" fill="n
   <rect x="${px + 47}" y="${py + 150}" width="26" height="26" rx="6" fill="none" stroke="${S}" stroke-width="1.5"/>
   <rect x="${px + 80}" y="${py + 150}" width="26" height="26" rx="6" fill="none" stroke="${S}" stroke-width="1.5"/>`;
 
-// network of connected nodes around the phone
-const nodes = [[270, 1020], [330, 980], [390, 1040], [300, 1090], [370, 1110], [440, 990], [250, 1150], [420, 1160]];
-[[0, 1], [1, 2], [0, 3], [3, 4], [2, 4], [1, 5], [2, 5], [3, 6], [4, 7], [px + 120, 1060, 0], [px + 120, 1140, 3]]
-  .forEach(e => {
-    const a = e.length === 3 ? [e[0], e[1]] : nodes[e[0]], b = e.length === 3 ? nodes[e[2]] : nodes[e[1]];
-    d += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${S}" stroke-width="1.3" stroke-dasharray="${e.length === 3 ? '4 4' : ''}"/>`;
-  });
-nodes.forEach(([x, y], i) => d += `<circle cx="${x}" cy="${y}" r="${i % 3 ? 5 : 8}" fill="#fff" stroke="${S}" stroke-width="1.8"/>`);
+// AI chip (X01) at the centre of a small neural network
+const cx = 360, cy = 1085, half = 42;
+// input layer from the phone, hidden layer, output layer
+const L1 = [1015, 1055, 1095, 1135, 1175].map(y => [262, y]);
+const L3 = [1030, 1085, 1140].map(y => [452, y]);
+L1.forEach(([x, y]) => [-24, 0, 24].forEach(o => d += `<line x1="${x}" y1="${y}" x2="${cx - half}" y2="${cy + o}" stroke="${S}" stroke-width="1.1" opacity=".8"/>`));
+L3.forEach(([x, y]) => [-24, 0, 24].forEach(o => d += `<line x1="${cx + half}" y1="${cy + o}" x2="${x}" y2="${y}" stroke="${S}" stroke-width="1.1" opacity=".8"/>`));
+[[px + 120, 1060, 1], [px + 120, 1140, 3]].forEach(([x, y, i]) => d += `<line x1="${x}" y1="${y}" x2="${L1[i][0]}" y2="${L1[i][1]}" stroke="${S}" stroke-width="1.3" stroke-dasharray="4 4"/>`);
+[...L1, ...L3].forEach(([x, y]) => d += `<circle cx="${x}" cy="${y}" r="6" fill="#fff" stroke="${S}" stroke-width="1.8"/>`);
+// chip body with pins
+for (let i = -2; i <= 2; i++) {
+  const o = i * 15;
+  d += `<line x1="${cx + o}" y1="${cy - half - 10}" x2="${cx + o}" y2="${cy - half}" stroke="${S}" stroke-width="2"/>
+        <line x1="${cx + o}" y1="${cy + half}" x2="${cx + o}" y2="${cy + half + 10}" stroke="${S}" stroke-width="2"/>`;
+}
+d += `<rect x="${cx - half}" y="${cy - half}" width="${half * 2}" height="${half * 2}" rx="12" fill="#fff" stroke="${S}" stroke-width="2.4"/>
+  <rect x="${cx - half + 9}" y="${cy - half + 9}" width="${half * 2 - 18}" height="${half * 2 - 18}" rx="7" fill="none" stroke="${S}" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="${cx}" y="${cy + 12}" text-anchor="middle" font-family="Be Vietnam Pro" font-weight="800" font-size="34" fill="${S}">AI</text>`;
+// X01 badge above the chip
+d += `<line x1="${cx}" y1="${cy - half - 10}" x2="${cx}" y2="${cy - half - 22}" stroke="${S}" stroke-width="1.6"/>
+  <rect x="${cx - 40}" y="${cy - half - 52}" width="80" height="30" rx="15" fill="${S}"/>
+  <text x="${cx}" y="${cy - half - 31}" text-anchor="middle" font-family="Be Vietnam Pro" font-weight="800" font-size="17" letter-spacing="1" fill="#fff">X01</text>`;
+// sparkles
+const spark = (x, y, r) => d += `<path d="M${x} ${y - r} Q${x} ${y} ${x + r} ${y} Q${x} ${y} ${x} ${y + r} Q${x} ${y} ${x - r} ${y} Q${x} ${y} ${x} ${y - r}Z" fill="${S}"/>`;
+spark(cx + 62, cy - 62, 11); spark(cx + 78, cy - 38, 6); spark(cx - 66, cy + 66, 7);
 
-// cloud-sync icon
-d += `<g transform="translate(330 1030)"><path d="M-22 8 a14 14 0 0 1 4 -27 a18 18 0 0 1 34 4 a12 12 0 0 1 2 23 Z" fill="#fff" stroke="${S}" stroke-width="1.8"/>
-  <path d="M0 2 v-14 m-6 6 l6 -6 l6 6" fill="none" stroke="${S}" stroke-width="1.8"/></g>`;
 // rising chart line
 d += `<polyline points="40,1110 70,1090 95,1098" fill="none" stroke="${S}" stroke-width="1.6"/>`;
 // binary sprinkles
 const bits = '1011 0010 1101 0110'.split(' ');
 bits.forEach((b, i) => d += `<text x="${30 + i * 14}" y="${1010 + i * 22}" font-family="monospace" font-size="12" fill="${S}">${b}</text>`);
 
-h += `<g mask="url(#fade)" filter="url(#soft)" opacity=".28">${d}</g>`;
+h += `<g mask="url(#fade)" filter="url(#soft)" opacity=".5">${d}</g>`;
 
 // clouds drawn over the line art so it melts into them
 const cloud = (cx, cy, s, o) => {
