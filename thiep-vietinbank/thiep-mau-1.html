@@ -15,8 +15,9 @@
       linear-gradient(180deg,#DDF0FF 0%,#F4FAFF 38%,#FFFFFF 60%,#FFEFE8 100%)}
   .bg{position:absolute;inset:0}
 
-  header{position:absolute;top:44px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;z-index:2}
+  header{position:absolute;top:40px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:flex-start;z-index:2}
   header img{height:56px;display:block}
+  .brand .sub{margin-top:6px;padding-left:4px;font-size:14px;font-weight:700;letter-spacing:2.6px;color:var(--blue);white-space:nowrap}
   .doc{font-size:14px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--blue);
     border:1.5px solid var(--blue);padding:10px 18px;border-radius:40px;background:rgba(255,255,255,.6)}
 
@@ -53,8 +54,8 @@
   <svg class="bg" id="bg" viewBox="0 0 900 1350"></svg>
 
   <header>
-    <img src="logo-vietinbank.png" alt="VietinBank">
-    <div class="doc">Thư tri ân</div>
+    <div class="brand"><img src="logo-vietinbank.png" alt="VietinBank"><div class="sub">CHI NHÁNH KIÊN GIANG</div></div>
+    <div class="doc" style="margin-top:10px">Thiệp tri ân</div>
   </header>
 
   <div class="content">
@@ -92,7 +93,12 @@ const bg = document.getElementById('bg');
 let h = `<defs>
   <radialGradient id="sun" cx="50%" cy="100%" r="60%"><stop offset="0" stop-color="#FFB59A" stop-opacity=".9"/><stop offset="1" stop-color="#FFB59A" stop-opacity="0"/></radialGradient>
   <linearGradient id="ray" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFF" stop-opacity=".8"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>
-  <linearGradient id="band" x1="0" x2="1"><stop offset="0" stop-color="#005991"/><stop offset=".72" stop-color="#1E8BD6"/><stop offset=".72" stop-color="#D8124A"/><stop offset="1" stop-color="#E8436F"/></linearGradient>
+  <linearGradient id="w1" x1="0" x2="1"><stop offset="0" stop-color="#FFB3C6" stop-opacity=".2"/><stop offset=".45" stop-color="#F0567F"/><stop offset="1" stop-color="#D8124A"/></linearGradient>
+  <linearGradient id="w2" x1="0" x2="1"><stop offset="0" stop-color="#8FD0FF"/><stop offset=".5" stop-color="#2E9BE6"/><stop offset="1" stop-color="#0A6FB8"/></linearGradient>
+  <linearGradient id="w3" x1="0" x2="1" y1="0" y2=".4"><stop offset="0" stop-color="#003A73"/><stop offset=".55" stop-color="#005991"/><stop offset=".85" stop-color="#1673BC"/><stop offset="1" stop-color="#B81447"/></linearGradient>
+  <linearGradient id="sheen" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="silk" x1="0" x2="1"><stop offset="0" stop-color="#7CC3F5" stop-opacity="0"/><stop offset=".45" stop-color="#4AA8EE"/><stop offset="1" stop-color="#F0567F"/></linearGradient>
+  <radialGradient id="bokeh"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".6" stop-color="#CFE8FF" stop-opacity=".5"/><stop offset="1" stop-color="#CFE8FF" stop-opacity="0"/></radialGradient>
   <linearGradient id="fadeG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".14" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
   <mask id="fade"><rect x="0" y="960" width="900" height="390" fill="url(#fadeG)"/></mask>
   <filter id="soft"><feGaussianBlur stdDeviation=".3"/></filter>
@@ -179,8 +185,23 @@ const cloud = (cx, cy, s, o) => {
   [[0, 0, 60], [55, -18, 52], [110, 0, 46], [-55, 8, 40], [160, 12, 34]].forEach(([dx, dy, rr]) => c += `<circle cx="${cx + dx * s}" cy="${cy + dy * s}" r="${rr * s}"/>`);
   return `<g fill="#fff" opacity="${o}">${c}<rect x="${cx - 90 * s}" y="${cy}" width="${280 * s}" height="${50 * s}"/></g>`;
 };
-h += cloud(60, 1250, 1.3, .9) + cloud(560, 1262, 1.5, .9) + cloud(300, 1285, 1.2, .95) + cloud(700, 175, .55, .7) + cloud(40, 520, .5, .6);
-h += `<path d="M0 1350 L0 1310 Q450 1272 900 1310 L900 1350Z" fill="url(#band)"/>`;
+h += cloud(60, 1250, 1.3, .9) + cloud(560, 1262, 1.5, .9) + cloud(300, 1285, 1.2, .95);
+
+// top: flowing silk light ribbons from the top-right corner + soft light bokeh (replaces the small clouds)
+for (let i = 0; i < 9; i++) {
+  const o = i * 9;
+  h += `<path d="M ${430 + o} -10 C ${600 + o} ${60 + o}, ${720 + o} ${10 + o}, 920 ${150 + o * 1.4}" fill="none" stroke="url(#silk)" stroke-width="${i % 3 ? 1.2 : 2.6}" opacity="${.22 + i * .05}"/>`;
+}
+[[860, 230, 26], [820, 300, 12], [770, 205, 9], [40, 300, 18], [90, 360, 8], [880, 470, 14]].forEach(([x, y, rr]) =>
+  h += `<circle cx="${x}" cy="${y}" r="${rr}" fill="url(#bokeh)"/>`);
+const star = (x, y, r, col) => h += `<path d="M${x} ${y - r} Q${x} ${y} ${x + r} ${y} Q${x} ${y} ${x} ${y + r} Q${x} ${y} ${x - r} ${y} Q${x} ${y} ${x} ${y - r}Z" fill="${col}" opacity=".7"/>`;
+star(836, 262, 9, '#4AA8EE'); star(60, 420, 7, '#F0567F'); star(744, 180, 5, '#F0567F');
+// bottom: layered gradient waves in brand colours with a light sheen on the crest
+h += `<path d="M0 1350 L0 1296 C 250 1250, 520 1326, 900 1256 L900 1350Z" fill="url(#w1)"/>
+  <path d="M0 1350 L0 1308 C 300 1274, 560 1342, 900 1284 L900 1350Z" fill="url(#w2)" opacity=".95"/>
+  <path d="M0 1308 C 300 1274, 560 1342, 900 1284" fill="none" stroke="url(#sheen)" stroke-width="1.6"/>
+  <path d="M0 1350 L0 1326 C 260 1300, 600 1360, 900 1314 L900 1350Z" fill="url(#w3)"/>
+  <path d="M0 1326 C 260 1300, 600 1360, 900 1314" fill="none" stroke="url(#sheen)" stroke-width="1.2" opacity=".7"/>`;
 bg.innerHTML = h;
 </script>
 </body>
