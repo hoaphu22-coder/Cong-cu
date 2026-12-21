@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Thiệp tri ân – VietinBank Chi nhánh Kiên Giang (mẫu 1: Bình minh)</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif:ital,wght@0,600;0,800;1,500;1,600&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+  :root{ --blue:#005991; --navy:#0B2E5C; --red:#D8124A; --sky:#1E8BD6; --muted:#4A5A70; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#ccc}
+  .card{width:900px;height:1350px;position:relative;overflow:hidden;color:var(--navy);
+    font-family:'Be Vietnam Pro',sans-serif;
+    background:
+      radial-gradient(800px 420px at 50% 100%, #FFD9C7 0%, transparent 70%),
+      linear-gradient(180deg,#DDF0FF 0%,#F4FAFF 38%,#FFFFFF 60%,#FFEFE8 100%)}
+  .bg{position:absolute;inset:0}
+
+  header{position:absolute;top:44px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;z-index:2}
+  header img{height:56px;display:block}
+  .doc{font-size:14px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--blue);
+    border:1.5px solid var(--blue);padding:10px 18px;border-radius:40px;background:rgba(255,255,255,.6)}
+
+  .content{position:absolute;inset:0;z-index:2}
+  .nowrap{white-space:nowrap}
+  .hero{position:absolute;top:160px;left:0;right:0;text-align:center}
+  .thanks{font-family:'Noto Serif',serif;font-style:italic;font-weight:500;font-size:64px;color:var(--red);line-height:1.1}
+  .name{font-weight:800;font-size:48px;letter-spacing:.5px;margin-top:10px;text-transform:uppercase;line-height:1.3}
+  .rule{width:120px;height:3px;margin:20px auto 0;background:linear-gradient(90deg,transparent,var(--red),transparent)}
+
+  .years{position:absolute;top:350px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:28px}
+  .years .l,.years .r{font-weight:800;text-transform:uppercase;letter-spacing:.5px;line-height:1.4;font-size:30px;white-space:nowrap}
+  .years .l{text-align:right}
+  .years small{display:block;font-size:17px;font-weight:600;letter-spacing:3px;color:var(--muted)}
+  .years .branch{display:block;font-size:19px;font-weight:700;letter-spacing:1px;color:var(--blue)}
+  .years .r b{color:var(--red)}
+  .num{font-family:'Noto Serif',serif;font-weight:800;font-size:200px;line-height:.85;color:var(--blue)}
+
+  .letter{position:absolute;top:592px;left:84px;right:84px;font-size:20px;line-height:1.68;color:#253246;
+    text-align:justify;text-wrap:pretty;hyphens:none}
+  .letter .hi{font-family:'Noto Serif',serif;font-style:italic;font-weight:600;font-size:23px;color:var(--navy);margin-bottom:12px;text-align:left}
+  .letter p+p{margin-top:12px}
+  .letter strong{color:var(--navy)}
+
+  .sign{position:absolute;top:1000px;right:84px;width:360px;text-align:center}
+  .sign .date{font-style:italic;font-size:16px;color:var(--muted)}
+  .sign .role{font-size:18px;font-weight:700;letter-spacing:1.5px;margin-top:8px;text-transform:uppercase}
+  .sign .space{height:70px}
+  .sign .who{font-family:'Noto Serif',serif;font-size:24px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="card" id="card">
+  <svg class="bg" id="bg" viewBox="0 0 900 1350"></svg>
+
+  <header>
+    <img src="logo-vietinbank.png" alt="VietinBank">
+    <div class="doc">Thư tri ân</div>
+  </header>
+
+  <div class="content">
+    <div class="hero">
+      <div class="thanks">Cảm ơn</div>
+      <div class="name nowrap">Anh Nguyễn Văn A</div>
+      <div class="rule"></div>
+    </div>
+
+    <div class="years">
+      <div class="l"><small>đã gắn bó cùng</small>VietinBank<span class="branch">Chi nhánh Kiên Giang</span></div>
+      <div class="num">12</div>
+      <div class="r"><small>tròn</small><b>năm</b><br>đồng hành</div>
+    </div>
+
+    <div class="letter">
+      <div class="hi">Thân gửi Anh Nguyễn Văn A,</div>
+      <p>Hôm nay là một cột mốc thật đặc biệt: tròn <strong>12 năm</strong> Anh trở thành thành viên của đại gia đình VietinBank Chi nhánh Kiên Giang. Suốt mười hai năm qua, mỗi chỉ tiêu được hoàn thành, mỗi khách hàng được phục vụ chu đáo đều mang đậm dấu ấn và tâm huyết của Anh.</p>
+      <p>Thay mặt Ban Giám đốc, tôi trân trọng cảm ơn Anh vì sự tin tưởng, tinh thần trách nhiệm và những đóng góp bền bỉ trong suốt thời gian qua. Kính chúc Anh và gia đình luôn mạnh khỏe, hạnh phúc; tiếp tục cùng Chi nhánh vững bước trên hành trình chuyển đổi số và viết tiếp những chặng đường mới.</p>
+    </div>
+
+    <div class="sign">
+      <div class="date">Ngày 20 tháng 12 năm 2026</div>
+      <div class="role nowrap">Giám đốc Chi nhánh</div>
+      <div class="space"></div>
+      <div class="who nowrap">Nguyễn Văn B</div>
+    </div>
+  </div>
+</div>
+
+<script>
+const bg = document.getElementById('bg');
+
+// ---- sunrise rays + clouds + brand band (theme "Bình minh")
+let h = `<defs>
+  <radialGradient id="sun" cx="50%" cy="100%" r="60%"><stop offset="0" stop-color="#FFB59A" stop-opacity=".9"/><stop offset="1" stop-color="#FFB59A" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ray" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFF" stop-opacity=".8"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>
+  <linearGradient id="band" x1="0" x2="1"><stop offset="0" stop-color="#005991"/><stop offset=".72" stop-color="#1E8BD6"/><stop offset=".72" stop-color="#D8124A"/><stop offset="1" stop-color="#E8436F"/></linearGradient>
+  <linearGradient id="fadeG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".35" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
+  <mask id="fade"><rect x="0" y="960" width="900" height="390" fill="url(#fadeG)"/></mask>
+  <filter id="soft"><feGaussianBlur stdDeviation=".7"/></filter>
+</defs>
+<ellipse cx="450" cy="1350" rx="620" ry="330" fill="url(#sun)"/>`;
+for (let i = 0; i < 11; i++) {
+  const a = (-160 + i * 14) * Math.PI / 180, L = 1100;
+  const x = 450 + Math.cos(a) * L, y = 1270 + Math.sin(a) * L, w = 22;
+  h += `<polygon points="450,1270 ${x - w},${y} ${x + w},${y}" fill="url(#ray)" opacity=".35"/>`;
+}
+
+// ---- faded "digital transformation" line art in the lower blank area
+const S = '#1E6FB8';
+let d = '';
+// circuit traces spreading across the width
+const trace = (pts, end) => {
+  d += `<polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="${S}" stroke-width="1.6"/>`;
+  const [x, y] = pts[pts.length - 1];
+  d += end ? `<circle cx="${x}" cy="${y}" r="4" fill="#fff" stroke="${S}" stroke-width="1.6"/>` : '';
+};
+[[1150, 0, 240], [1175, 0, 180], [1200, 0, 300], [1225, 0, 130]].forEach(([y, x0, x1]) =>
+  trace([[x0, y], [x1, y], [x1 + 24, y - 24], [x1 + 90, y - 24]], true));
+[[1190, 900, 700], [1210, 900, 640], [1230, 900, 760]].forEach(([y, x0, x1]) =>
+  trace([[x0, y], [x1, y], [x1 - 24, y - 24], [x1 - 80, y - 24]], true));
+
+// smartphone with banking app + QR
+const px = 110, py = 1000;
+d += `<rect x="${px}" y="${py}" width="120" height="210" rx="18" fill="#fff" fill-opacity=".6" stroke="${S}" stroke-width="2"/>
+  <rect x="${px + 45}" y="${py + 10}" width="30" height="5" rx="2.5" fill="${S}"/>
+  <rect x="${px + 14}" y="${py + 28}" width="92" height="34" rx="6" fill="none" stroke="${S}" stroke-width="1.5"/>
+  <rect x="${px + 22}" y="${py + 38}" width="40" height="5" rx="2.5" fill="${S}"/>
+  <rect x="${px + 22}" y="${py + 48}" width="60" height="5" rx="2.5" fill="${S}" opacity=".6"/>`;
+// QR code pattern
+const qx = px + 30, qy = py + 76, c = 6;
+const finder = (x, y) => `<rect x="${x}" y="${y}" width="${c * 3}" height="${c * 3}" fill="none" stroke="${S}" stroke-width="2"/><rect x="${x + c}" y="${y + c}" width="${c}" height="${c}" fill="${S}"/>`;
+d += finder(qx, qy) + finder(qx + c * 7, qy) + finder(qx, qy + c * 7);
+let qs = 41;
+for (let i = 0; i < 10; i++) for (let j = 0; j < 10; j++) {
+  if ((i < 4 && j < 4) || (i > 5 && j < 4) || (i < 4 && j > 5)) continue;
+  qs = (qs * 16807) % 2147483647;
+  if (qs % 3 === 0) d += `<rect x="${qx + i * c}" y="${qy + j * c}" width="${c - 1}" height="${c - 1}" fill="${S}"/>`;
+}
+d += `<rect x="${px + 14}" y="${py + 150}" width="26" height="26" rx="6" fill="none" stroke="${S}" stroke-width="1.5"/>
+  <rect x="${px + 47}" y="${py + 150}" width="26" height="26" rx="6" fill="none" stroke="${S}" stroke-width="1.5"/>
+  <rect x="${px + 80}" y="${py + 150}" width="26" height="26" rx="6" fill="none" stroke="${S}" stroke-width="1.5"/>`;
+
+// network of connected nodes around the phone
+const nodes = [[270, 1020], [330, 980], [390, 1040], [300, 1090], [370, 1110], [440, 990], [250, 1150], [420, 1160]];
+[[0, 1], [1, 2], [0, 3], [3, 4], [2, 4], [1, 5], [2, 5], [3, 6], [4, 7], [px + 120, 1060, 0], [px + 120, 1140, 3]]
+  .forEach(e => {
+    const a = e.length === 3 ? [e[0], e[1]] : nodes[e[0]], b = e.length === 3 ? nodes[e[2]] : nodes[e[1]];
+    d += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${S}" stroke-width="1.3" stroke-dasharray="${e.length === 3 ? '4 4' : ''}"/>`;
+  });
+nodes.forEach(([x, y], i) => d += `<circle cx="${x}" cy="${y}" r="${i % 3 ? 5 : 8}" fill="#fff" stroke="${S}" stroke-width="1.8"/>`);
+
+// cloud-sync icon
+d += `<g transform="translate(330 1030)"><path d="M-22 8 a14 14 0 0 1 4 -27 a18 18 0 0 1 34 4 a12 12 0 0 1 2 23 Z" fill="#fff" stroke="${S}" stroke-width="1.8"/>
+  <path d="M0 2 v-14 m-6 6 l6 -6 l6 6" fill="none" stroke="${S}" stroke-width="1.8"/></g>`;
+// rising chart line
+d += `<polyline points="40,1110 70,1090 95,1098" fill="none" stroke="${S}" stroke-width="1.6"/>`;
+// binary sprinkles
+const bits = '1011 0010 1101 0110'.split(' ');
+bits.forEach((b, i) => d += `<text x="${30 + i * 14}" y="${1010 + i * 22}" font-family="monospace" font-size="12" fill="${S}">${b}</text>`);
+
+h += `<g mask="url(#fade)" filter="url(#soft)" opacity=".28">${d}</g>`;
+
+// clouds drawn over the line art so it melts into them
+const cloud = (cx, cy, s, o) => {
+  let c = '';
+  [[0, 0, 60], [55, -18, 52], [110, 0, 46], [-55, 8, 40], [160, 12, 34]].forEach(([dx, dy, rr]) => c += `<circle cx="${cx + dx * s}" cy="${cy + dy * s}" r="${rr * s}"/>`);
+  return `<g fill="#fff" opacity="${o}">${c}<rect x="${cx - 90 * s}" y="${cy}" width="${280 * s}" height="${50 * s}"/></g>`;
+};
+h += cloud(60, 1250, 1.3, .9) + cloud(560, 1262, 1.5, .9) + cloud(300, 1285, 1.2, .95) + cloud(700, 175, .55, .7) + cloud(40, 520, .5, .6);
+h += `<path d="M0 1350 L0 1310 Q450 1272 900 1310 L900 1350Z" fill="url(#band)"/>`;
+bg.innerHTML = h;
+</script>
+</body>
+</html>
