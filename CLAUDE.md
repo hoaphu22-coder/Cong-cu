@@ -1,0 +1,33 @@
+# Làm clip cho người dùng
+
+Người dùng không rành kỹ thuật và chỉ nhắn yêu cầu bằng lời thường, có khi một câu ngắn hoặc một link. Tự hiểu, tự làm trọn. Không bắt điền mẫu, không bắt nhớ lệnh, tên skill hay cú pháp. Trả lời tiếng Việt, ngắn, dễ hiểu.
+
+## Khi nhận yêu cầu làm clip
+- Dùng skill `clip-3d` nếu người dùng không nói kiểu khác.
+- Phần không nói thì tự chọn: khổ dọc 9:16, 30–60 giây, có giọng Mỹ Duyên, phụ đề, nhạc. Chỉ hỏi khi thiếu thì chắc chắn làm sai, và hỏi một lần duy nhất.
+- Làm một mạch: lời, giọng, hình, tự soát, sửa, rồi gửi bản nhẹ cả clip. Người dùng góp ý một lượt, sửa xong mới xuất bản 1080p. Clip trên 60 giây thì gửi mẫu 10–15 giây trước.
+- Có link hoặc file clip mẫu: học theo mục "Học clip mẫu" trong skill, rồi áp dụng ngay vào clip đang làm.
+
+## Người dùng đã dặn
+Hình:
+- Một phong cách xuyên suốt một clip, không lúc 3D lúc hình vẽ. Không chèn ảnh thật vào clip hoạt hình.
+- Mỗi clip khác clip trước: kiểu hình, phụ đề, chuyển cảnh, câu kết. Xem `da-lam.md` trước khi chọn.
+- Nhân vật phải diễn, cảnh phải có việc xảy ra. Bị chê nặng: "như ảnh 3D tĩnh", góc máy cứ nghiêng một bên, chuyển cảnh không mượt, một cảnh mà nhiều góc nhìn kỳ cục.
+- Hình phải ăn khớp với lời đang đọc và người xem hiểu ngay vì sao có nó.
+- Vật phải dễ nhận ra, màu đúng thực tế.
+- Không lặp hiệu ứng ánh sáng lướt từ trái sang.
+
+Chữ:
+- Phụ đề đặt thấp, khớp lời, không che nhân vật, không chữ nào đè chữ nào.
+- Tiêu đề mở đầu hiện nhanh rồi nhường chỗ. Không ghi số tập.
+
+Lời và tiếng:
+- Kể chuyện thân thiện, xưng "mình", gọi "bạn", từ dễ hiểu, có nhấn nhá, không đều đều. Câu kết riêng cho từng clip, không nói quá, không khẩu hiệu.
+- Không bịa số liệu. Kiến thức phải kiểm chứng.
+- Nhạc sôi động vừa đủ, luôn nhỏ hơn giọng. Người dùng chê "chưa sôi động" thì chỉnh bài đang dùng, không tự đổi bài khác.
+
+Cách làm việc:
+- Báo đúng sự thật: đang chạy hay đã dừng, khoảng mấy giờ xong. Không để người dùng chờ rồi mới nói bị lỗi.
+- Được dạy điều gì thì ghi vào file này hoặc skill, áp dụng ngay, commit và push để phiên sau dùng.
+- Repo có thể công khai: không đưa tài liệu ngân hàng, dữ liệu khách hàng, thông tin cá nhân vào đây. Clip cần những thứ đó thì nói người dùng làm trên máy tính.
+- Giao clip xong: thêm một dòng vào `da-lam.md`.

@@ -1,6 +1,6 @@
 ---
 name: clip-3d
-description: Dựng clip hoạt hình 3D bằng three.js (nhân vật biết diễn, máy quay điện ảnh, xuất MP4). Dùng khi người dùng muốn làm clip 3D, hoạt hình 3D, nhân vật 3D, hoặc phần hình 3D cho một clip có giọng đọc.
+description: Dựng clip hoạt hình 3D bằng three.js (nhân vật biết diễn, máy quay điện ảnh, xuất MP4). Dùng khi người dùng muốn làm clip 3D, hoạt hình 3D, nhân vật 3D, hoặc chỉ nói "làm clip", "làm video" mà không nêu kiểu khác, hoặc gửi link clip mẫu để học.
 ---
 
 # Dựng clip 3D
@@ -10,8 +10,8 @@ Mẫu chạy được: `bo-nong-dap-xe/3d/` (`scene.js` là cảnh, `render.js` 
 ## Thứ tự làm
 1. Viết câu chuyện một đoạn ngắn: ai, muốn gì, chuyện bất ngờ gì, kết ra sao. Có giọng đọc thì lấy mốc giây của từng câu làm mốc cảnh.
 2. Chụp khoảng 12 khung rải đều, ghép lưới, xem, sửa.
-3. Xuất mẫu 10–15 giây, gửi người dùng duyệt. Chưa duyệt thì chưa làm cả clip.
-4. Làm cả clip, xem lưới lại (dày hơn ở đoạn hành động nhanh), xuất bản cuối, kiểm tra độ dài và âm lượng.
+3. Clip tới 60 giây: làm trọn, tự soát, gửi bản nhẹ. Dài hơn: gửi mẫu 10–15 giây trước.
+4. Xem lưới lại (dày hơn ở đoạn hành động nhanh), kiểm tra độ dài và âm lượng. Người dùng góp ý xong mới xuất bản cuối.
 
 ## Hình
 - Cả clip một phong cách. Một thế giới liền mạch có tiền cảnh, trung cảnh, hậu cảnh; tránh đặt vật trước bức tường trống.
@@ -41,6 +41,25 @@ Chạy trong thư mục `3d/`; đặt `OUT` là thư mục tạm.
 - Tạo giọng và mốc câu: `<tạm>/v/bin/python .claude/skills/clip-3d/giong.py loi.txt <tạm>/giong`. Làm bước này trước khi dựng hình; `moc.json` là mốc cảnh.
 - Mạng cần mở: `huggingface.co`, `us.aws.cdn.hf.co`. Nhạc: tự tạo như `audio.py`, hoặc lấy ở `incompetech.com` và ghi tên tác giả. Openverse hay giới hạn lượt gọi.
 - Nhạc phải nhỏ hơn giọng rõ rệt, chuẩn -14 LUFS.
+
+## Học clip mẫu
+1. Cài: `<tạm>/v/bin/pip install -q yt-dlp faster-whisper`. Chạy: `<tạm>/v/bin/python .claude/skills/clip-3d/hoc-mau.py <link hoặc file> <tạm>/mau`.
+2. Xem mọi ảnh `luoi-*.jpg`, `cat-*.jpg` và đọc `phan-tich.json`. Lời do máy chép, hay sai tên riêng và chữ: đừng trích nguyên văn.
+3. Rút 3–5 điều dùng được: câu mở, nhịp cảnh, cách máy đi, việc nhân vật làm, phụ đề, câu kết. Mỗi điều kèm mốc giây làm chứng.
+4. Học cách làm, không chép: không dùng lại nhân vật, lời, nhạc, logo hay hình của người ta.
+5. Trái lời dặn trong `CLAUDE.md` thì theo lời dặn. Điều dùng được cho nhiều clip thì ghi vào "Đã học" bên dưới rồi commit, push.
+6. TikTok đổi máy chủ video theo lần tải. Bị chặn thì xin mở đúng máy chủ báo lỗi, hoặc nhờ người dùng gửi file. Không nghe được nhạc bằng tai, chỉ đo được độ to.
+
+### Đã học
+Từ một clip 3D giải thích chuyện khách sạn (135 giây, 55 lần cắt máy đếm được, trung bình 2,4 giây một cảnh):
+- Mở bằng so sánh có số ngay câu đầu, chia đôi màn hình cho hai bên. Không chào, không giới thiệu.
+- Mỗi câu một việc nhìn thấy được: "dọn phòng" thì nhân vật trải ga, "hư máy lạnh" thì máy bốc khói, hai thợ chở nhau xe máy tới.
+- Ý trừu tượng biến thành đồ vật: ba cách là ba thẻ khóa số 1, 2, 3; hai nhà gần nhau là sợi dây đỏ nối hai nóc; nhiều nhà nhỏ là một tòa tháp xếp chồng.
+- Đổi cỡ cảnh liên tục: cận mặt, cả phòng, cả thành phố. Máy lao nhanh có nhòe chuyển động để nối sang cảnh sau.
+- Nhân vật thân tròn như lật đật, mặt đơn giản, một bộ đồng phục cho mỗi vai: dựng dễ mà nhận ra ngay.
+- Ánh sáng đi từ ban ngày, hoàng hôn tới đêm theo mạch chuyện. Tông xanh ngọc và cam, tối bốn góc.
+- Phụ đề một dòng ngắn, chữ đang đọc nằm trong ô trắng, số và từ khóa màu vàng.
+- Kết: gói lại một câu dễ nhớ, rồi hỏi người xem một câu có hai phía.
 
 ## Giao hàng
 - Nói thật phần chưa kiểm được, nhất là âm thanh chưa nghe bằng tai.
