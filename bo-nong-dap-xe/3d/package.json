@@ -1,0 +1,1 @@
+{"name":"bo-nong-dap-xe-3d","private":true,"scripts":{"render":"node render.js"},"dependencies":{"esbuild":"^0.28.2","three":"^0.188.0"}}
