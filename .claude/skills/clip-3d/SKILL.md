@@ -61,6 +61,15 @@ Từ một clip 3D giải thích chuyện khách sạn (135 giây, 55 lần cắ
 - Phụ đề một dòng ngắn, chữ đang đọc nằm trong ô trắng, số và từ khóa màu vàng.
 - Kết: gói lại một câu dễ nhớ, rồi hỏi người xem một câu có hai phía.
 
+## Máy quay điện ảnh (mẫu: `dom-dom/`)
+- `dom-dom/may.js` dùng lại được cho clip khác: gộp 10 khung con mỗi khung để có nhòe chuyển động và xóa phông thật, tỏa sáng, chỉnh màu. Mỗi cảnh trả về vị trí máy, điểm nhìn, điểm nét, khẩu độ, lóe và `up` (đẩy hình lên chừa chỗ phụ đề).
+- Chuyển cảnh: lao xuyên vào vật rồi ra thế giới khác, lia nhanh cùng chiều ở hai đầu chỗ cắt, đổi nét xa gần, cẩu máy. Mỗi kiểu một lần, có lý do theo lời.
+- Mốc hình lấy từ mốc từng chữ (`moc.json`). Đổi lời là số thứ tự chữ đổi: soát lại mọi `w(câu, chữ)`.
+- Sao và chấm sáng nhỏ bị xóa phông sẽ vỡ thành chùm chấm: ẩn sao, phóng to chấm và giảm sáng.
+- Mắt, miệng, lông mày phải xoay ôm theo mặt cong, không thì nhìn nghiêng sẽ lòi ra.
+- Giọng VieNeu lúc đúng lúc sai: mỗi câu đọc 4 lần, cho whisper nghe rồi chọn bản khớp nhất. Tránh chữ "tr".
+- Thứ tự tiết kiệm: soát lời, tạo giọng, chụp khung, soát hình, rồi mới xuất cả clip (52 giây ở 720p mất khoảng 25 phút).
+
 ## Giao hàng
 - Nói thật phần chưa kiểm được, nhất là âm thanh chưa nghe bằng tai.
 - Không đưa tài liệu nội bộ ngân hàng hay dữ liệu khách hàng vào repo.
