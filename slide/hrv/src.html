@@ -21,7 +21,7 @@ h1{position:absolute;left:84px;top:44px;font-size:178px;line-height:1.05;font-we
 svg.xe{pointer-events:none;position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:visible}
 .net{fill:none;stroke:var(--muc);stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round}
 .thuoc{stroke:var(--muc);stroke-width:4;fill:none}
-.so{paint-order:stroke;stroke:var(--san);stroke-width:20px;stroke-linejoin:round;font-weight:700;font-size:48px;fill:var(--muc);font-family:Archivo;font-stretch:112%}
+.so{paint-order:stroke;stroke:var(--san);stroke-width:29px;stroke-linejoin:round;font-weight:700;font-size:48px;fill:var(--muc);font-family:Archivo;font-stretch:112%}
 .gia{position:absolute;left:1448px;top:326px;width:400px}
 .ban{height:212px;perspective:900px}
 .ban b{display:block;font-size:42px;line-height:1.15;font-weight:700;white-space:nowrap}
@@ -126,7 +126,7 @@ function nhan(){
  const f=(id,x,y,neo)=>{const [a,b]=P(x,y),e=$('#'+id);e.setAttribute('x',a);e.setAttribute('y',b+17);e.setAttribute('text-anchor',neo)};
  for(const k in SO)$('#'+k).textContent=`${SO[k].a} ${ghiSo(SO[k].v*dem[k])} mm`;
  f('lCS',545,452,'middle');f('lD',548,512,'middle');
- const c=$('#lC'),[a,b]=P(1150,176);c.setAttribute('x',a);c.setAttribute('y',b);c.setAttribute('text-anchor','middle');c.setAttribute('transform',`rotate(-90 ${a} ${b}) translate(0 17)`);
+ const c=$('#lC'),[a,b]=P(1150,190);c.setAttribute('x',a);c.setAttribute('y',b);c.setAttribute('text-anchor','middle');c.setAttribute('transform',`rotate(-90 ${a} ${b}) translate(0 17)`);
 }
 // giá: tách từng chữ số như bảng lật
 function tach(){$$('.ban .n').forEach(n=>{const t=n.textContent.trim();n.innerHTML=[...t].map(c=>`<i>${c}</i>`).join('')})}
