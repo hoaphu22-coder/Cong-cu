@@ -1,0 +1,79 @@
+<!DOCTYPE html><meta charset="utf-8">
+<!-- Paper-cut sea scene of the "Ra khơi" card, 900x1350 css px, transparent sky.
+     Needs three@0.170 at /node_modules/three and Be Vietnam Pro ExtraBold at /bold.ttf. -->
+<style>body{margin:0;background:transparent}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three';
+import {TTFLoader} from 'three/addons/loaders/TTFLoader.js';
+import {Font} from 'three/addons/loaders/FontLoader.js';
+const R=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});
+R.setPixelRatio(devicePixelRatio);R.setSize(900,1350);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;document.body.append(R.domElement);
+const S=new T.Scene(),d=60,cam=new T.PerspectiveCamera(2*Math.atan(6.75/d)*180/Math.PI,900/1350,1,100);cam.position.z=d;
+// page pixels -> world units
+const X=x=>(x-450)/100,Y=y=>(675-y)/100,V=(x,y)=>new T.Vector2(X(x),Y(y));
+const paper=c=>new T.MeshStandardMaterial({color:c,roughness:.85});
+function cut(shape,c,z,depth=.05,parent=S){
+  const g=new T.ExtrudeGeometry(shape,{depth,bevelEnabled:true,bevelThickness:.012,bevelSize:.012,bevelSegments:3,curveSegments:40});
+  const m=new T.Mesh(g,paper(c));m.position.z=z;m.castShadow=m.receiveShadow=true;parent.add(m);return m}
+const poly=p=>new T.Shape(p.map(([x,y])=>V(x,y)));
+const path=(f)=>{const s=new T.Shape();f({m:(x,y)=>s.moveTo(X(x),Y(y)),l:(x,y)=>s.lineTo(X(x),Y(y)),q:(a,b,x,y)=>s.quadraticCurveTo(X(a),Y(b),X(x),Y(y)),c:(a,b,e,f,x,y)=>s.bezierCurveTo(X(a),Y(b),X(e),Y(f),X(x),Y(y))});return s};
+const wave=(f,bottom)=>{const p=[];for(let x=-60;x<=960;x+=5)p.push([x,f(x)]);p.push([960,bottom],[-60,bottom]);return poly(p)};
+const font=await new Promise(k=>new TTFLoader().load('/bold.ttf',j=>k(new Font(j))));
+const text=(t,px,cx,cy,c,z,sy=1)=>{const sh=font.generateShapes(t,px/100),g=new T.ExtrudeGeometry(sh,{depth:.03,bevelEnabled:false,curveSegments:24});g.scale(1,sy,1);g.center();
+  const m=new T.Mesh(g,paper(c));m.position.set(X(cx),Y(cy),z);m.castShadow=m.receiveShadow=true;S.add(m)};
+const dot=(x,y,r,c,z)=>{const h=new T.Shape();h.absarc(X(x),Y(y),r/100,0,Math.PI*2);return cut(h,c,z,.02)};
+const flat=m=>{m.castShadow=m.receiveShadow=false}; // far-away pieces stay clean of shadows
+const bar=(x1,y1,x2,y2,w,c,z)=>{const a=Math.atan2(y2-y1,x2-x1),i=Math.sin(a)*w/2,j=Math.cos(a)*w/2;return cut(poly([[x1+i,y1-j],[x2+i,y2-j],[x2-i,y2+j],[x1-i,y1+j]]),c,z,.012)};
+
+// rising sun and island silhouettes on the horizon
+flat(dot(812,424,40,'#FF8FA8',-2.6));
+flat(cut(path(p=>{p.m(560,480);p.q(620,418,680,432);p.q(720,392,772,424);p.q(850,410,960,470);p.l(960,520);p.l(560,520)}),'#BFE2F7',-2.4));
+flat(cut(path(p=>{p.m(-60,470);p.q(20,425,80,440);p.q(170,415,260,462);p.q(300,470,340,486);p.l(340,520);p.l(-60,520)}),'#CBE8FA',-2.45));
+
+// twelve waves, one per year, from pale distance to deep brand blue; the twelfth, this year, is red
+const ramp=['#CDEBFD','#8ACFF6','#3AA5EA','#0E78C0','#005991','#00477A'].map(c=>new T.Color(c));
+const wv=i=>x=>468+i*18.5+(6+i*.95)*Math.sin(x/(74+i*7)+i*1.9)+(2+i*.35)*Math.sin(x/31+i*2.7);
+for(let i=0;i<12;i++){const t=i/10*(ramp.length-1),n=Math.min(ramp.length-2,t|0),c=i===11?new T.Color('#D8124A'):ramp[n].clone().lerp(ramp[n+1],t-n);cut(wave(wv(i),760),c,i===11?.32:-2.2+i*.2)}
+// the next wave is still a blank page: the letter is written on it
+cut(wave(x=>706+9*Math.sin(x/150+.6)+3*Math.sin(x/47),1500),'#FFFFFF',.5);
+
+// lighthouse on its rock, between waves 5 and 6
+const L=-1.14;
+cut(path(p=>{p.m(70,610);p.q(84,548,130,540);p.q(160,520,206,536);p.q(262,544,282,610)}),'#0B3E6E',L-.03);
+cut(poly([[136,545],[149,366],[203,366],[216,545]]),'#FFFFFF',L+.05,.07);
+cut(poly([[136,545],[138.5,511],[213.5,511],[216,545]]),'#D8124A',L+.13,.02);
+cut(poly([[147.2,391],[149,366],[203,366],[204.8,391]]),'#D8124A',L+.13,.02);
+cut(poly([[140,366],[140,356],[212,356],[212,366]]),'#0B2E5C',L+.14,.06);
+cut(poly([[155,356],[155,318],[197,318],[197,356]]),'#FFE9A8',L+.08,.05);
+for(const x of [155,176,197])bar(x,318,x,356,3,'#0B2E5C',L+.15);
+cut(path(p=>{p.m(146,318);p.q(152,290,176,284);p.q(200,290,206,318)}),'#0B2E5C',L+.12,.06);
+dot(176,279,6,'#D8124A',L+.2);
+text('AI',34,176,427,'#005991',L+.14,1.1);text('X01',23,176,472,'#D8124A',L+.14,1.2);
+
+// sailing boat riding the twelfth wave
+const B=-.12;
+bar(556,316,556,650,7,'#0B2E5C',B+.02);
+cut(path(p=>{p.m(545,326);p.q(436,440,366,606);p.q(455,624,545,612)}),'#005991',B+.06,.05);       // mainsail
+cut(path(p=>{p.m(545,326);p.q(513,362,490,392);p.q(516,400,545,398)}),'#3AA5EA',B+.13,.015);
+cut(path(p=>{p.m(568,344);p.q(660,470,690,606);p.q(628,618,568,610)}),'#D8124A',B+.04,.05);        // jib
+cut(path(p=>{p.m(556,314);p.q(580,302,604,314);p.q(584,320,556,330)}),'#D8124A',B+.05,.02);        // pennant
+cut(path(p=>{p.m(388,632);p.l(716,622);p.q(700,690,660,712);p.l(440,712);p.q(404,690,388,632)}),'#FFFFFF',B+.12,.09); // hull
+cut(path(p=>{p.m(395,656);p.q(550,664,709,647);p.q(706,660,702,668);p.q(550,684,401,676)}),'#005991',B+.24,.015);
+text('12',94,473,562,'#FFFFFF',B+.15);
+
+// gulls
+for(const [x,y,s] of [[318,392,1],[372,416,.7],[766,372,.85]])flat(cut(path(p=>{p.m(x-24*s,y-7*s);p.q(x-10*s,y-14*s,x,y);p.q(x+10*s,y-14*s,x+24*s,y-7*s);p.q(x+10*s,y-7*s,x,y+7*s);p.q(x-10*s,y-7*s,x-24*s,y-7*s)}),'#FFFFFF',-1));
+
+// closing swell at the foot of the card
+cut(wave(x=>1192+(x/900)*92+13*Math.sin(x/120+1),1500),'#CDEBFD',.68);
+cut(wave(x=>1226+(x/900)*70+13*Math.sin(x/105+2.4),1500),'#3AA5EA',.82);
+cut(wave(x=>1262+(x/900)*48+11*Math.sin(x/118+.2),1500),'#D8124A',.96);
+cut(wave(x=>1290+(x/900)*32+10*Math.sin(x/98+2),1500),'#005991',1.1);
+
+// several slightly offset lights give soft paper shadows
+S.add(new T.AmbientLight(0xffffff,1.75));
+for(let i=0;i<10;i++){const a=i*2.4,r=.25*Math.sqrt(i)*3.2,l=new T.DirectionalLight(0xffffff,.165);l.position.set(-9+r*Math.cos(a),17+r*Math.sin(a),24);l.castShadow=true;l.shadow.mapSize.set(2048,2048);
+  Object.assign(l.shadow.camera,{left:-9,right:9,top:9,bottom:-9,near:1,far:60});l.shadow.bias=-.0008;l.shadow.radius=3;S.add(l)}
+R.render(S,cam);document.title='done';
+</script>
