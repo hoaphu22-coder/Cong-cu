@@ -51,7 +51,9 @@ Mẫu cách nghĩ, không dùng lại y nguyên:
 
 ## 5. Thương hiệu
 - Có logo thì dùng file gốc, đặt phía trên, chừa vùng trống quanh logo. Không vẽ lại, không lấy logo đơn vị khác.
-- Màu thương hiệu chỉ dùng làm điểm nhấn; màu nền theo nội dung.
+- Mặc định màu thương hiệu làm điểm nhấn, màu nền theo nội dung. Khi người dùng yêu cầu "nhận diện chuẩn" hoặc slide nói về sản phẩm của chính đơn vị (26/12/2026): nền trắng, các mảng lớn chỉ dùng đúng màu thương hiệu.
+- Logo kèm tên chi nhánh ở góc trên trái mọi trang, cùng một chỗ, luôn trên nền trắng; mảng màu và hình không được lấn vào vùng quanh logo.
+- Vẽ màn hình ứng dụng thì ghi rõ là hình minh hoạ, dùng dữ liệu giả.
 - Kho này công khai: không lưu logo, số liệu, tài liệu ngân hàng, thông tin khách hàng vào đây. Bộ slide cần những thứ đó thì nhắc người dùng làm trên máy tính.
 
 ## 6. Bản HTML phải có
