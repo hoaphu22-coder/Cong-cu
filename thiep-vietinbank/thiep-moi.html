@@ -55,5 +55,10 @@
     <div class="who">Nguyễn Văn B</div>
   </div>
 </div>
+<script>
+// ?k=glass (crystal) or ?k=line (silk strands) swaps in the matching 3D layers
+const k=new URLSearchParams(location.search).get('k');
+if(k)for(const l of k==='glass'?['hero','chip']:['hero'])document.querySelector('.'+l).src=`lop-3d-${l}-${k}.png`;
+</script>
 </body>
 </html>
