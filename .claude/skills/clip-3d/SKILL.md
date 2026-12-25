@@ -35,6 +35,13 @@ Chạy trong thư mục `3d/`; đặt `OUT` là thư mục tạm.
 - Xuất phim: `OUT=<tạm> node render.js`
 - Khổ dọc TikTok: đổi `1920, 1080` và `16 / 9` trong `scene.js`, đổi cỡ canvas trong `index.html`, rồi đặt lại góc máy cho khung dọc.
 
+## Giọng đọc và nhạc
+- Người dùng có gửi file giọng thì dùng file đó. Không có thì tạo bằng VieNeu, mặc định giọng `Mỹ Duyên` (nữ, miền Nam). Số và chữ viết tắt viết theo cách đọc.
+- Cài một lần mỗi phiên cloud: `python3 -m venv <tạm>/v && <tạm>/v/bin/pip install -q vieneu`
+- Tạo giọng và mốc câu: `<tạm>/v/bin/python .claude/skills/clip-3d/giong.py loi.txt <tạm>/giong`. Làm bước này trước khi dựng hình; `moc.json` là mốc cảnh.
+- Mạng cần mở: `huggingface.co`, `us.aws.cdn.hf.co`. Nhạc: tự tạo như `audio.py`, hoặc lấy ở `incompetech.com` và ghi tên tác giả. Openverse hay giới hạn lượt gọi.
+- Nhạc phải nhỏ hơn giọng rõ rệt, chuẩn -14 LUFS.
+
 ## Giao hàng
 - Nói thật phần chưa kiểm được, nhất là âm thanh chưa nghe bằng tai.
 - Không đưa tài liệu nội bộ ngân hàng hay dữ liệu khách hàng vào repo.
