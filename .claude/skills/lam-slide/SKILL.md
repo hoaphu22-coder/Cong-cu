@@ -92,4 +92,6 @@ Lấy miễn phí qua npm khi dựng, rồi nhúng vào file: `gsap` (chuyển �
 
 Quy tắc cài thêm: chỉ đồ miễn phí, đọc nội dung và kiểm nguồn trước. Thứ gì tốn tiền hoặc cần tạo tài khoản phải hỏi người dùng. Không dùng dịch vụ gửi nội dung slide ra ngoài.
 
-Khung dựng HTML và kho mẫu (`frontend-slides`, 67 phong cách, nền động, infographic) nằm trong skill `lam-slide` trên máy tính người dùng, chưa có ở đây. Muốn dùng thì người dùng gửi thư mục đó sau khi bỏ dữ liệu nội bộ.
+Khung chạy được: `slide/hrv/` (`src.html` là slide, `dong.js` nhúng phông và thư viện thành một file, `chup.js` chụp theo mốc giây, `thu.js` bấm thử). Chạy `npm install` rồi `node dong.js`. Chép phần điều khiển (bước, vuốt, chọn slide, Chỉnh sửa, lưu); hình, màu, hiệu ứng phải làm mới. Khung hiện chỉ có một slide, bộ nhiều slide phải mở rộng phần chuyển slide. Hình SVG phủ toàn khung phải đặt `pointer-events:none`, không thì che nút bấm.
+
+Khung cũ và kho mẫu (`frontend-slides`, 67 phong cách, nền động, infographic) nằm trong skill `lam-slide` trên máy tính người dùng, chưa có ở đây. Muốn dùng thì người dùng gửi thư mục đó sau khi bỏ dữ liệu nội bộ.

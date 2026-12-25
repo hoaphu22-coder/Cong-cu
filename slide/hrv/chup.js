@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1920,height:1080}});p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>m.type()=='error'&&console.log(m.text()));
+for(const t of process.argv.slice(2)){await p.goto('file://'+__dirname+'/hrv.html?t='+t);await p.waitForTimeout(300);await p.screenshot({path:`t${t}.png`})}await b.close()})()
