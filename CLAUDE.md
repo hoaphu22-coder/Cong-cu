@@ -32,3 +32,6 @@ Cách làm việc:
 - Repo có thể công khai: không đưa tài liệu ngân hàng, dữ liệu khách hàng, thông tin cá nhân vào đây. Clip cần những thứ đó thì nói người dùng làm trên máy tính.
 - Clip nào cũng cho một Claude thứ hai (agent mới, không kể cho nó cách mình đã làm) soát độc lập trước khi giao: lượt một soát lời, tra nguồn trên mạng, làm trước khi tạo giọng; lượt hai soát khung hình đã xuất. Người dùng đã đồng ý việc này, không cần hỏi lại. Báo cho người dùng nó bắt được lỗi gì, đã sửa gì.
 - Giao clip xong: thêm một dòng vào `da-lam.md`.
+
+## Khi nhận yêu cầu làm slide
+- Dùng skill `lam-slide`. Slide và clip là hai việc riêng, không lẫn quy tắc của nhau.
