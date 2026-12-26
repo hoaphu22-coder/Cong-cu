@@ -29,8 +29,13 @@ Bảng soát, rút từ lỗi thật đã mắc:
 - Chuyển cảnh: vật không biến mất trong một khung, không trắng xóa hai lần liền.
 - Bối cảnh: phòng có trống người không, nhân vật có ở đúng chỗ làm việc không (giao dịch thì tại quầy, không đứng giữa sảnh), người ở nền có cử động không.
 - Chiều sâu: cảnh có vật 3D thật ở gần và ở giữa không, hay chỉ là người đứng trước ảnh nền.
+- Vạch lạ: đường kẻ sàn, nẹp mỏng dựng bằng khối bị kéo quá dẹt sẽ lóe vệt trắng đè lên người. Vẽ đường kẻ vào ảnh sàn thay vì dựng khối.
+- Máy quay đi vòng: chữ và bong bóng ở giữa khung có thể trôi ra mép, soát lại từng khung có chữ.
 - Nghĩa: người tắt tiếng có hiểu nhầm không (ví dụ tiền tới trường mà trông như con nhận tiền).
 - Tiếng: từng câu ngắn phải to hơn tiếng động rõ rệt; chữ phụ đề không sáng sớm hơn tiếng.
+
+## Không gian 3D thật
+Người dùng chê nền ảnh phẳng là "chưa 3D lắm". Dựng phòng bằng khối, ảnh chỉ làm cảnh ngoài cửa kính. Mẫu: `banker-chuyen-tien/khong-gian.js` có quầy bo tròn, máy tính quay về người gõ, bàn phím nhún, ghế, chậu cây, hành lang vòm, phòng trọ; `phongGD` trong `scene.js` cho đồng nghiệp gõ máy, khách ngồi, người đi ngang. Dùng lại cách dựng, đổi hình dáng và màu cho clip mới.
 
 ## Hình
 - Cả clip một phong cách. Một thế giới liền mạch có tiền cảnh, trung cảnh, hậu cảnh; tránh đặt vật trước bức tường trống.

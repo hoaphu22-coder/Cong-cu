@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 import { Reflector } from 'three/examples/jsm/objects/Reflector.js';
 import { W, H, V, scene, camera, group, hemi, key, RIM, clamp, lerp } from './do.js';
-import A1 from './anh/1.jpg'; import A2 from './anh/2.jpg'; import A3 from './anh/3.jpg';
+import A1 from './anh/1.jpg'; import A2 from './anh/2b.jpg'; import A3 from './anh/3.jpg';
 camera.layers.enable(1);
 const TAN = .4663, ASP = 9 / 16, tai = u => new Promise(r => new THREE.TextureLoader().load(u, t => { t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.MirroredRepeatWrapping; t.anisotropy = 8; r(t); }));
 export const cho = [];
@@ -32,3 +32,7 @@ export function sang(kieu) { const [kc, ki, kp, hs, hg, hi, e, r] = { bank: ['#f
 export const datDen = (x, z) => { key.target.position.set(x, 0, z); key.position.x += x; key.position.z += z; };
 // màn hình phẳng chiếu đúng màu ảnh (điện thoại trước khi máy lao vào)
 export const manAnh = (g, w, h) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.ShaderMaterial({ transparent: true, uniforms: { a: g.m.a, o: { value: 1 } }, vertexShader: 'varying vec2 q; void main(){ q = uv; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }', fragmentShader: 'varying vec2 q; uniform sampler2D a; uniform float o; vec3 nguoc(vec3 y){ y = clamp(y, 0., .93); vec3 A = 2.43*y - 2.51, B = .59*y - .03, C = .14*y; return (-B - sqrt(max(B*B - 4.*A*C, 0.)))/(2.*A); } void main(){ gl_FragColor = vec4(nguoc(texture2D(a, q).rgb), o); }' })); return m; };
+// không gian 3D thật: chỉ dùng gương sàn, bóng đổ thẳng lên sàn của phòng
+export const nen3 = (k = .22) => { [BANK, BAY, TRO].forEach(q => q.visible = false); bong.visible = false; guong.visible = k > 0; guong.material.uniforms.k.value = k; scene.background = null; };
+export function sang3(kieu) { const [kc, ki, kp, hs, hg, hi, e, r] = { bank: ['#fff1dc', 2.6, [-6, 7.5, 5.5], '#dcebff', '#7f95b4', .55, .26, '#cfe6ff'], bay: ['#ffe6d6', 2.5, [4.5, 7, 7.5], '#ffeef4', '#b87890', .6, .24, '#ffd0e2'], tro: ['#ffcfa4', 1.9, [-5, 5.5, 3.5], '#a8dbe8', '#7a4a55', .32, .14, '#7fe0f2'] }[kieu]; key.color.set(kc); key.intensity = ki; key.position.set(...kp); hemi.color.set(hs); hemi.groundColor.set(hg); hemi.intensity = hi; scene.environmentIntensity = e; RIM.value.set(r); }
+{ const cu = guong.onBeforeRender; guong.onBeforeRender = function (...a) { if ((globalThis.__con || 0) % 4 === 0) cu.apply(this, a); }; }

@@ -18,7 +18,7 @@ Mã SWIFT chỉ ngân hàng, còn số tài khoản (hoặc IBAN) mới là ch�
 | Câu | Ai làm gì, gây ra gì, nối bằng gì |
 |---|---|
 | 1 | Bảng lật chữ sân bay lạch cạch ra chữ, máy bay giấy lượn qua ống kính vào phòng giao dịch |
-| 2 | Cô Hoa lo, Queenie chỉ vào điện thoại; máy lao vào màn hình, app hoá sân bay tí hon |
+| 2 | Tại quầy số 3, cô Hoa ngồi trước quầy lo lắng, quầy bên có khách và đồng nghiệp gõ máy; Queenie chỉ vào điện thoại; máy lao vào màn hình, app hoá sân bay tí hon |
 | 3 | Tờ lệnh gấp thành máy bay giấy; ở cửa một, tên trường in lên cánh |
 | 4 | Cửa hai: thẻ mã SWIFT đeo vào máy bay như thẻ hành lý; vệt đường băng hiện số tài khoản |
 | 5 | Cửa ba: hồ sơ mở ra, giấy báo học phí kẹp vào, dấu đóng xuống |
@@ -26,5 +26,5 @@ Mã SWIFT chỉ ngân hàng, còn số tài khoản (hoặc IBAN) mới là ch�
 | 7 | Kính lúp của Queenie rọi vào tên trường, lộ ô thiếu chữ |
 | 8 | Chữ thiếu rơi vào ô trống; mã sinh viên dán lên đuôi; dò từng dòng; ngón tay bấm xác nhận |
 | 9 | Thanh chắn mở, máy bay cất cánh xuyên cửa sổ vào mây |
-| 10 | Bay tới cửa sổ phòng trọ mùa đông, đáp vào tay con; tin nhắn hiện lên |
+| 10 | Ngoài cửa sổ phòng trọ, máy bay đáp xuống nóc trường; con giơ tờ lệnh có dấu trường đã nhận, tin nhắn hiện lên |
 | 11 | Cô và Queenie mừng ở quầy; máy bay lượn về đúng chỗ mở đầu |

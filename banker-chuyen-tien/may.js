@@ -26,7 +26,7 @@ export function cineCamera(renderer, scene, camera, W, H) {
     renderer.autoClear = false; renderer.setRenderTarget(sum); renderer.setClearColor(0, 1); renderer.clear();
     let v;
     for (let i = 0; i < N; i++) {
-      v = update(t + ((i + .5) / N - .5) * shutter);
+      v = update(t + ((i + .5) / N - .5) * shutter); globalThis.__con = i; renderer.shadowMap.autoUpdate = false; renderer.shadowMap.needsUpdate = i % 4 === 0; // bóng đổ và gương chỉ vẽ lại 2 lần mỗi khung
       camera.fov = v.fov; camera.position.copy(v.p); camera.up.set(0, 1, 0); camera.lookAt(v.l);
       if (v.yaw) camera.rotateOnWorldAxis(camera.up, v.yaw); if (v.tilt) camera.rotateX(v.tilt);
       camera.updateMatrixWorld(); camera.matrixWorld.extractBasis(R, U, F); P.copy(camera.position);
