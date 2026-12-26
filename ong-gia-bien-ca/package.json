@@ -1,0 +1,1 @@
+{"name":"ong-gia-bien-ca","private":true,"scripts":{"render":"node render.js"},"dependencies":{"@fontsource/barlow-condensed":"^6.0.0","@fontsource/be-vietnam-pro":"^6.0.0","@fontsource/lora":"^6.0.0","esbuild":"^0.28.2"}}
