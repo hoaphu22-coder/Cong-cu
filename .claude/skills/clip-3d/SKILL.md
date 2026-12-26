@@ -27,6 +27,8 @@ Bảng soát, rút từ lỗi thật đã mắc:
 - Chữ trên hình: không sát mép, không bị tay hay vật che, dấu mộc không đè chữ khác.
 - Nhân vật: không bị cắt nửa người ở mép khung; nét mặt hợp lời (nói chuyện xấu thì không cười); không đứng yên quá 2 giây.
 - Chuyển cảnh: vật không biến mất trong một khung, không trắng xóa hai lần liền.
+- Bối cảnh: phòng có trống người không, nhân vật có ở đúng chỗ làm việc không (giao dịch thì tại quầy, không đứng giữa sảnh), người ở nền có cử động không.
+- Chiều sâu: cảnh có vật 3D thật ở gần và ở giữa không, hay chỉ là người đứng trước ảnh nền.
 - Nghĩa: người tắt tiếng có hiểu nhầm không (ví dụ tiền tới trường mà trông như con nhận tiền).
 - Tiếng: từng câu ngắn phải to hơn tiếng động rõ rệt; chữ phụ đề không sáng sớm hơn tiếng.
 
