@@ -21,7 +21,7 @@ export function noiCom(s) {
   // dây điện
   tube(g, [[1.2, yr - 1.5, -.6], [1.9, yr - 1.6, -.9], [2.6, yr - 1.62, -.3], [3.4, yr - 1.62, -1.1], [4.2, yr - 1.4, -1.6]], .05, '#3a2530');
   const n = 72, D = Array.from({ length: n }, (_, i) => { const a = Math.PI + i / (n - 1) * TAU; return V(Math.sin(a) * 1.2, yr + .03, Math.cos(a) * 1.2 - .02); }), M = cua(g, n);
-  g.dien = ({ ha, mi, co, run, nx = 0, ny = 0 }) => { const a = .88 * ha + run * .035; nap.rotation.x = -a; g.scale.set(1 - .05 * co, 1 + .07 * co, 1 - .05 * co); g.position.y = (yr - 1.7) * -.07 * co * 0; can.position.y = -.06 - .1 * ha; E.forEach(e => { e.rx ??= e.rotation.x; e.rotation.x = e.rx + 1.05 * ha; e.mi(mi, nx, ny); }); M.visible = a > .02; M.dat(D, D.map(q => { const z = q.z + R; return V(q.x, yr + .03 + z * Math.sin(a), -R + z * Math.cos(a)); })); };
+  g.dien = ({ ha, mi, co, run, nx = 0, ny = 0 }) => { const a = .8 * ha + run * .035; nap.rotation.x = -a; g.scale.set(1 - .05 * co, 1 + .07 * co, 1 - .05 * co); g.position.y = (yr - 1.7) * -.07 * co * 0; can.position.y = -.06 - .1 * ha; E.forEach(e => { e.rx ??= e.rotation.x; e.vt ??= e.position.clone(); e.rotation.x = e.rx + .95 * ha; e.position.set(e.vt.x, e.vt.y - .02 * ha, e.vt.z + .14 * ha); e.mi(mi, nx, ny); }); M.visible = a > .02; M.dat(D, D.map(q => { const z = q.z + R; return V(q.x, yr + .03 + z * Math.sin(a), -R + z * Math.cos(a)); })); };
   g.zc = .7; g.mieng = V(0, -.85, 1.45); return g;
 }
 
