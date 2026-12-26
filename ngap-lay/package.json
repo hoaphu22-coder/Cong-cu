@@ -1,0 +1,1 @@
+{"name":"ngap-lay","private":true,"scripts":{"render":"node render.js"},"dependencies":{"@fontsource/phudu":"^5.2.5","esbuild":"^0.28.2","three":"^0.188.0"}}
