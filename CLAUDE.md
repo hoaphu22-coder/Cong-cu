@@ -23,7 +23,7 @@ Chữ:
 
 Lời và tiếng:
 - Kể chuyện thân thiện, xưng "mình", gọi "bạn", từ dễ hiểu, có nhấn nhá, không đều đều. Câu kết riêng cho từng clip, không nói quá, không khẩu hiệu.
-- Giọng đọc phải tươi, có sức sống. Người dùng chê giọng nam Đức Trí ở clip gan là "buồn ngủ quá": không dùng lại. Chọn giọng theo độ sôi nổi, không chỉ theo độ rõ; đổi giọng mới thì gửi mẫu ngắn cho người dùng nghe trước khi dựng cả clip.
+- Giọng đọc phải tươi, có sức sống. Người dùng chê giọng nam Đức Trí ở clip gan là "buồn ngủ quá": không dùng lại. Chọn giọng theo độ sôi nổi, không chỉ theo độ rõ; đổi giọng mới thì gửi mẫu ngắn cho người dùng nghe trước khi dựng cả clip. Giọng nam người dùng đã chọn: Hải Đăng và Adam.
 - Không bịa số liệu. Kiến thức phải kiểm chứng.
 - Nhạc sôi động vừa đủ, luôn nhỏ hơn giọng. Người dùng chê "chưa sôi động" thì chỉnh bài đang dùng, không tự đổi bài khác.
 

@@ -17,11 +17,11 @@ def pad(ms, d): t = tt(d); return sum(np.sin(2 * np.pi * hz(m) * k * t + p) * a 
 def kick(): t = tt(.28); return np.sin(2 * np.pi * np.cumsum(48 + 95 * np.exp(-t * 38)) / SR) * np.exp(-t * 13)
 def bell(m, d=1.6): t = tt(d); f = hz(m); return sum(np.sin(2 * np.pi * f * r * t) * a * np.exp(-t * q) for r, a, q in ((1, .6, 3), (2.76, .3, 6), (5.4, .15, 11)))
 KICK, SNAP, SHK = kick(), noise(.11, 1200, 6500) * np.exp(-tt(.11) * 45), noise(.05, 5000, 14000) * np.exp(-tt(.05) * 80)
-# --- nhạc: 124 nhịp/phút, vui kiểu nhà máy; tối thì thưa, gan xơ thì lặng ---
+# --- nhạc: 128 nhịp/phút, vui kiểu nhà máy; tối thì thưa, gan xơ thì lặng ---
 def mar(m, d=.5): t = tt(d); f = hz(m); return (np.sin(2 * np.pi * f * t) * np.exp(-7 * t) + .3 * np.sin(2 * np.pi * f * 4 * t) * np.exp(-18 * t) + .08 * np.sin(2 * np.pi * f * 9.2 * t) * np.exp(-40 * t)) * np.minimum(1, t / .0015)
 def org(ms, d): t = tt(d); return sum(np.sin(2 * np.pi * hz(m) * k * t) * a for m in ms for k, a in ((1, .6), (2, .25), (3, .12))) / len(ms) * np.minimum(1, t / .01) * np.exp(-5 * t)
 c = ev["cuts"]; CLAP = sum(np.pad(noise(.13, 900, 5000) * np.exp(-tt(.13) * 32), (k, 1200 - k)) for k in (0, 530, 1060)) / 1.6; OPEN = noise(.16, 6000, 15000) * np.exp(-tt(.16) * 22)
-B = 60 / 124; chords = [(60, 64, 67), (57, 60, 64), (65, 69, 72), (55, 59, 62)]; roots = (36, 33, 41, 31)
+B = 60 / 128; chords = [(60, 64, 67), (57, 60, 64), (65, 69, 72), (55, 59, 62)]; roots = (36, 33, 41, 31)
 tune = [72, None, 76, 79, None, 76, 72, None, 69, None, 72, 76, None, 72, 69, None, 77, None, 81, 84, None, 81, 77, 76, 74, None, 79, None, 83, 79, 74, None]
 endm = D - 1.35; n = 0; start = .1
 while True:
@@ -30,10 +30,11 @@ while True:
     bar = n // 8; ch = chords[bar % 4]; sick = c[11] - .05 < t < c[12]; dark = ev["night"] < t < c[2] or t > c[14] or sick; full = not dark and t > c[1]
     if n % 2 and not sick: add(music, t, org([m + 12 for m in ch], .24), .11, -.2)
     if n % 8 in ((0, 3, 6) if not sick else (0,)): add(music, t, bass(roots[bar % 4] + 12, B * .8), .24)
-    if n % 4 == 0 and not sick: add(music, t, KICK, .46 if full else .28)
-    if n % 8 == 4 and not sick: add(music, t, CLAP, .2 if full else .1, .1)
+    if n % 4 == 0 and not sick: add(music, t, KICK, .54 if full else .28)
+    if full and n % 16 in (11, 15): add(music, t, KICK, .3)
+    if n % 4 == 2 and not sick: add(music, t, CLAP, .24 if full else .1, .1)
     if not sick: add(music, t + (.016 if n % 2 else 0), SHK, .075 if n % 2 else .035, -.3)
-    if full and n % 8 == 6: add(music, t, OPEN, .05, .25)
+    if full and n % 2: add(music, t, OPEN, .05, .25)
     m = tune[n % 32]
     if m and (not sick or n % 4 == 0): add(music, t, mar(m if not sick else m - 12), .17 if full else .11, .25)
     if full and n % 4 == 3: add(music, t, mar(ch[(n // 4) % 3] + 24, .3), .06, -.4)
