@@ -16,7 +16,7 @@ export function cineCamera(renderer, scene, camera, W, H) {
     float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233)) + seed)*43758.5453); }
     void main(){ vec2 q = u - .5; vec3 c = texture2D(a, u).rgb + texture2D(b1, u).rgb*.42 + texture2D(b2, u).rgb*.5;
       c = mix(c*ex, fc, flash); c *= 1. - vig*smoothstep(.28, .85, length(q*vec2(.95, .8)));
-      c = aces(c); float l = dot(c, vec3(.3, .6, .1)); c = mix(vec3(l), c, 1.12); c = mix(c, c*vec3(.93, 1.02, 1.08), 1. - smoothstep(0., .35, l));
+      c = aces(c); float l = dot(c, vec3(.3, .6, .1)); c = mix(vec3(l), c, .95); c = mix(c, c*vec3(.93, 1.02, 1.08), 1. - smoothstep(0., .35, l));
       c = pow(max(c, 0.), vec3(1./2.2)); c += (h(gl_FragCoord.xy) - .5)*.022; gl_FragColor = vec4(c, 1.); }`,
     { a: { value: sum.texture }, b1: { value: levels[0][0].texture }, b2: { value: levels[1][0].texture }, ex: { value: 1 }, flash: { value: 0 }, fc: { value: new THREE.Color(1, 1, 1) }, seed: { value: 0 }, vig: { value: .75 } });
   const pass = (m, target) => { quad.material = m; renderer.setRenderTarget(target); renderer.render(qs, cam); };
