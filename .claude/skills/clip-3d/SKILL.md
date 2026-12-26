@@ -10,7 +10,7 @@ Mẫu chạy được: `bo-nong-dap-xe/3d/` (`scene.js` là cảnh, `render.js` 
 ## Thứ tự làm
 1. Viết câu chuyện một đoạn ngắn: ai, muốn gì, chuyện bất ngờ gì, kết ra sao. Có giọng đọc thì lấy mốc giây của từng câu làm mốc cảnh.
 2. Chụp khoảng 12 khung rải đều, ghép lưới, xem, sửa.
-3. Clip tới 60 giây: làm trọn, tự soát, gửi bản nhẹ. Dài hơn: gửi mẫu 10–15 giây trước.
+3. Clip tới 60 giây: làm trọn, tự soát, cho Claude thứ hai soát chéo tới khi sạch lỗi, rồi mới gửi bản nhẹ. Dài hơn: gửi mẫu 10–15 giây trước.
 4. Xem lưới lại (dày hơn ở đoạn hành động nhanh), kiểm tra độ dài và âm lượng. Người dùng góp ý xong mới xuất bản cuối.
 
 ## Hình

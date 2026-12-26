@@ -5,7 +5,7 @@ Người dùng không rành kỹ thuật và chỉ nhắn yêu cầu bằng lờ
 ## Khi nhận yêu cầu làm clip
 - Dùng skill `clip-3d` nếu người dùng không nói kiểu khác.
 - Phần không nói thì tự chọn: khổ dọc 9:16, 30–60 giây, có giọng Mỹ Duyên, phụ đề, nhạc. Chỉ hỏi khi thiếu thì chắc chắn làm sai, và hỏi một lần duy nhất.
-- Làm một mạch: lời, giọng, hình, tự soát, sửa, rồi gửi bản nhẹ cả clip. Người dùng góp ý một lượt, sửa xong mới xuất bản 1080p. Clip trên 60 giây thì gửi mẫu 10–15 giây trước.
+- Làm một mạch: lời, giọng, hình, tự soát, Claude thứ hai soát chéo, sửa tới sạch lỗi, rồi mới gửi bản nhẹ cả clip. Người dùng góp ý một lượt, sửa xong mới xuất bản 1080p. Clip trên 60 giây thì gửi mẫu 10–15 giây trước.
 - Có link hoặc file clip mẫu: học theo mục "Học clip mẫu" trong skill, rồi áp dụng ngay vào clip đang làm.
 
 ## Người dùng đã dặn
@@ -37,4 +37,6 @@ Cách làm việc:
 - Được dạy điều gì thì ghi vào file này hoặc skill, áp dụng ngay, commit và push để phiên sau dùng.
 - Repo có thể công khai: không đưa tài liệu ngân hàng, dữ liệu khách hàng, thông tin cá nhân vào đây. Clip cần những thứ đó thì nói người dùng làm trên máy tính.
 - Clip nào cũng cho một Claude thứ hai (agent mới, không kể cho nó cách mình đã làm) soát độc lập trước khi giao: lượt một soát lời, tra nguồn trên mạng, làm trước khi tạo giọng; lượt hai soát khung hình đã xuất. Người dùng đã đồng ý việc này, không cần hỏi lại. Báo cho người dùng nó bắt được lỗi gì, đã sửa gì.
+- Không gửi bản nhẹ khi Claude thứ hai chưa soát xong. Thứ tự bắt buộc: xuất bản nhẹ, Claude thứ hai soát thật kỹ cả clip (đối chiếu từng lời dặn ở trên, từng cảnh, cả người và đồ ở nền), sửa hết lỗi, xuất lại, soát chéo lại bản mới; sạch lỗi mới gửi. Người dùng hối "xong thì gửi" vẫn phải soát xong trước, chỉ báo giờ xong. Người dùng đã bực vì nhận bản còn lỗi rồi mới nghe sửa thêm.
+- Chỉ xuất 1080p khi người dùng bảo, và chỉ từ đúng bản nhẹ họ đã xem. Có sửa gì sau bản đó thì gửi lại bản nhẹ trước.
 - Giao clip xong: thêm một dòng vào `da-lam.md`.
