@@ -89,7 +89,16 @@ Từ một clip chuyển động đồ họa (30 giây, trung bình 1,1 giây m�
 - Màn hình chia dải dọc: một nhân vật, mỗi dải một thế giới. Cột quay kiểu máy đánh số rồi khớp thành một hình.
 - Khác mẫu: giữ một phong cách 3D, chỉ đổi ánh sáng và bối cảnh, vì người dùng không muốn lúc 3D lúc hình vẽ.
 
-### Tranh minh họa kênh sách (mẫu: `ong-gia-bien-ca/`)
+### Kênh sách: hướng hiện tại (`kenh-sach/`, đang làm dở)
+Cách dẫn chuyện của clip Xuân Diệu, có mốc giây:
+- 0–13: đọc câu hay nhất, nói tên bài, rồi hỏi hai câu "điều gì khiến", "vì sao". Chào kênh một câu.
+- 15–18: hứa đường đi: "8 bài thơ sẽ đưa chúng ta qua cuộc đời Xuân Diệu". Mỗi trích dẫn là một chặng.
+- Mỗi chặng: hoàn cảnh ngắn, đọc nguyên văn, rồi soi đúng một chữ (chữ "lấy" 50, chữ "chắc" 114, "tôi buồn" lặp hai lần 146), rồi nối sang lòng người xem.
+- Nối chặng bằng câu hỏi hoặc hình ảnh cũ: muốn buộc gió, sau lại gửi hương cho gió (241–248).
+- 362 trở đi: trả lời câu hỏi mở đầu, quay lại hình ảnh đầu tiên (374). Giọng điềm tĩnh, không hô hào.
+Hình: vật lớn chi tiết cao chiếm nửa khung, chữ Lora lớn kem và vàng ở nửa kia, nhãn nhỏ in hoa, phụ đề nghiêng đậm in hoa có chữ đang đọc màu vàng, hạt bay, máy trôi chậm. Tránh cháy sáng và màu gắt: hạ đèn khi dùng `may.js`.
+
+### Tranh phẳng kênh sách (`ong-gia-bien-ca/`, bị chê không hiện đại, chỉ dùng lại đồ nghề)
 Học từ clip Xuân Diệu (407 giây, khổ ngang, 33 lần cắt, trung bình 12 giây một cảnh):
 - Mở bằng câu thơ hay nhất, rồi hỏi "vì sao lại vội vàng?" kèm đồng hồ lớn (0–12 giây). Chào kênh sau câu hỏi.
 - Vài bối cảnh dùng lại nhiều lần (vườn hồng, đồng hồ, sách mở, biển), mỗi bối cảnh một bảng màu trầm. Chữ có chân, dòng đầu trắng kem, dòng sau vàng nhạt.
