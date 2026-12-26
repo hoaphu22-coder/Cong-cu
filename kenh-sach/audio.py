@@ -25,14 +25,21 @@ while b < I["duration"]:
     b += bar; k += 1
 def whoosh(s, a, z): n = nl(s); t = T(s) / s; return (lp(n, a) * (1 - t) + lp(n, z) * t) * np.sin(np.pi * t) ** 2
 def bell(m, s=2): t = T(s); return sum(np.sin(2 * np.pi * hz(m) * r * t) * np.exp(-t * e) * g for r, e, g in ((1, 2.2, 1), (2.76, 4, .4), (5.4, 7, .2))) * np.minimum(1, t / .003)
-for i in range(16): put(fx, lp(nl(.03), 3200) * np.exp(-T(.03) * 130), .15 + i * .26 - i * i * .003, .30, .3)
-for c in C[1:]: put(fx, whoosh(.7, 500, 2600), c - .35, .38)
-put(fx, whoosh(1.2, 1800, 5000), I["open"] - .2, .34, .3)
-t = T(1.3); put(fx, np.sin(2 * np.pi * np.cumsum(180 + 420 * t ** 1.4) / sr) * t / 1.3 * np.minimum(1, (1.3 - t) / .1), I["red"] - 1.0, .10, .3); put(fx, (lambda n: n - lp(n, 2500))(nl(1.2)) * np.exp(-T(1.2) * 2.5), I["red"] + .1, .07, .4)
-for i, m in enumerate((69, 72, 76, 81)): put(fx, bell(m, 1.2), I["pills"] + i * .22, .16, -.3)
-for i, m in enumerate((74, 77, 81, 86, 89)): put(fx, bell(m, 2), I["land"] - .1 + i * .06, .11, .2)
-put(fx, whoosh(1.5, 900, 4500), I["pass"] - .9, .55, .1)
-for i, m in enumerate((89, 86, 81, 77)): put(fx, bell(m, 1.5), I["pass"] + .2 + i * .09, .07, .3)
+def boom(f=52, s=1.1, dr=9): t = T(s); return np.sin(2 * np.pi * (f * t + 7 * (1 - np.exp(-t * 26)))) * np.exp(-t * dr * .5) + .5 * lp(nl(s), 900) * np.exp(-t * dr * 2.2)
+def riser(s): t = T(s) / s; n = nl(s); return (lp(n, 900) * (1 - t) + lp(n, 6500) * t) * t ** 2.2
+def chuong(ms, t0, g, st=.06, pan=.2): [put(fx, bell(m, 1.9), t0 + i * st, g, pan) for i, m in enumerate(ms)]
+put(fx, whoosh(1.4, 700, 3800), -.0, .5); [put(fx, lp(nl(.03), 3200) * np.exp(-T(.03) * 130), .1 + i * .13, .28, (-.4, .4)[i % 2]) for i in range(int(I["ham"] / .13) + 14)]
+put(fx, whoosh(.7, 900, 4200), I["ham"] - .5, .5)
+for c in C[1:]: put(fx, whoosh(.7, 600, 3400), c - .42, .5)
+for q in I["slam"]: put(fx, boom(), q, .6); put(fx, (lambda n: n - lp(n, 3000))(nl(.5)) * np.exp(-T(.5) * 9), q, .12)
+for a0, b0 in I["tu"]: put(fx, riser(b0 - a0), a0, .26); chuong((74, 78, 81, 86), b0 - .1, .09)
+put(fx, whoosh(1.2, 1800, 5000), I["open"] - .1, .4, .3)
+put(fx, riser(1.3), I["boom"] - 1.3, .3, .2); put(fx, boom(44, 1.4, 6), I["boom"], .85, .1)
+for i in range(26): put(fx, bell(92 + int(rng.integers(0, 22)), .5), I["boom"] + rng.random() ** 2 * .9, .05 + .06 * rng.random(), rng.random() - .3)
+for i, q in enumerate(I["card"]): put(fx, whoosh(.45, 900, 3500), q - .15, .3, -.4 + i * .27); put(fx, boom(70, .4, 18), q + .3, .3); put(fx, bell((69, 72, 76, 81)[i], 1.2), q + .3, .12, -.4 + i * .27)
+for q in I["thud"]: put(fx, boom(78, .45, 16), q, .42, .4)
+chuong((74, 77, 81, 86, 89), I["land"] - .1, .12); chuong((77, 81, 84, 89, 93, 96), I["buom"], .08, .08, -.1)
+put(fx, whoosh(1.5, 900, 4500), I["pass"] - .9, .6, .1); chuong((89, 86, 81, 77), I["pass"] + .2, .07, .09, .3)
 wv = subprocess.run(["ffmpeg", "-v", "error", "-i", "giong.wav", "-af", "highpass=f=80,equalizer=f=3200:t=q:w=1:g=2,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120", "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True, check=True).stdout
 v = np.zeros(N); y = np.frombuffer(wv, "<f4"); v[:min(N, len(y))] = y[:N]
 rms = lambda x: np.sqrt(np.mean(x ** 2)) + 1e-9; on = np.convolve(np.abs(v) > .015, np.ones(4800) / 4800, "same") > .05
