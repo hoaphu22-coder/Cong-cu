@@ -89,6 +89,19 @@ Từ một clip chuyển động đồ họa (30 giây, trung bình 1,1 giây m�
 - Màn hình chia dải dọc: một nhân vật, mỗi dải một thế giới. Cột quay kiểu máy đánh số rồi khớp thành một hình.
 - Khác mẫu: giữ một phong cách 3D, chỉ đổi ánh sáng và bối cảnh, vì người dùng không muốn lúc 3D lúc hình vẽ.
 
+### Tranh minh họa kênh sách (mẫu: `ong-gia-bien-ca/`)
+Học từ clip Xuân Diệu (407 giây, khổ ngang, 33 lần cắt, trung bình 12 giây một cảnh):
+- Mở bằng câu thơ hay nhất, rồi hỏi "vì sao lại vội vàng?" kèm đồng hồ lớn (0–12 giây). Chào kênh sau câu hỏi.
+- Vài bối cảnh dùng lại nhiều lần (vườn hồng, đồng hồ, sách mở, biển), mỗi bối cảnh một bảng màu trầm. Chữ có chân, dòng đầu trắng kem, dòng sau vàng nhạt.
+- Phân tích chữ ngay trên hình: hai chữ "chân", "gần" nối nhau bằng nét cong (86–100 giây).
+- Kết quay về câu mở đầu để trả lời câu hỏi.
+Cách làm ở kênh mình:
+- Vẽ bằng Canvas 2D: nhanh hơn 3D nhiều, 60 giây ở 720p xuất khoảng 1 phút. Lệnh: `PY=<tạm>/v/bin/python bash lam.sh <tạm>/ra <tạm>/ra.mp4`; bản đẹp thêm `WIDTH=1080 CRF=18`.
+- `ve.js` có sẵn: người nhìn nghiêng tay chân tự gập, thuyền, cá kiếm, cá mập, bộ xương cá, sư tử, trời, mây, biển, nước bắn. `scene.js` có bàn gỗ và cuốn sách lật bìa: tranh lùi ra thành bìa, bìa mở, chui vào trang; kết gấp sách lại.
+- Khác mẫu: khổ dọc, cảnh ngắn 2–6 giây, nhân vật diễn theo từng chữ thay vì tranh gần như đứng yên.
+- Bài học: chữ nứt vỡ chỉ giữ 0,3 giây, lâu hơn thì giống hỏng phông. "Thắng" phải thấy hành động thắng (phóng lao trúng), không chỉ thấy cá nhảy. Dây phải xuyên qua nắm tay. Đồ vật dùng ở cảnh trước (cột buồm) phải còn ở cảnh sau.
+- Nhiều lượt giọng, tự chọn và ghép: `giong_chon.py` (cách dùng ở đầu file). Giọng Mỹ Duyên hơi chậm: tốc độ 1,15–1,18.
+
 ## Giao hàng
 - Nói thật phần chưa kiểm được, nhất là âm thanh chưa nghe bằng tai.
 - Không đưa tài liệu nội bộ ngân hàng hay dữ liệu khách hàng vào repo.
