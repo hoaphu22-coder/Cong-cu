@@ -82,6 +82,13 @@ Từ một clip 3D giải thích chuyện khách sạn (135 giây, 55 lần cắ
 - Cơ thể học phải đúng cả ở chi tiết phụ: vị trí so với xương sườn, bộ phận không tự mọc lại thì không được mất rồi hiện lại.
 - Ống chích: kim hướng lên, không chĩa vào ai. Không dùng chữ thập đỏ.
 
+Từ một clip chuyển động đồ họa (30 giây, trung bình 1,1 giây một cảnh). Mẫu chạy được: `banker-thang-12/nhip.js`, nhạc `nhac_nhip.py`; xuất bằng `VAO=nhip.js`:
+- Chọn một vật nhỏ làm sợi dây xuyên clip (ở mẫu là cặp kính, ở kênh Chuyện Banker là bông hoa trắng của Queenie). Mở bằng cận vật đó trong tối, kết quay về nó để clip lặp liền.
+- Nối cảnh bằng cách lao máy vào vật rồi lùi ra từ vật khác cùng hình, cùng màu, cùng chỗ (nhụy hoa thành tâm đồng hồ, 3,5–4,3 giây trong đoạn thử).
+- Mọi cú cắt, chữ nện, đổi dáng rơi đúng phách nhạc. Chữ khối 3D rơi xuống, bẹp, nảy, tóe lửa, máy rung.
+- Màn hình chia dải dọc: một nhân vật, mỗi dải một thế giới. Cột quay kiểu máy đánh số rồi khớp thành một hình.
+- Khác mẫu: giữ một phong cách 3D, chỉ đổi ánh sáng và bối cảnh, vì người dùng không muốn lúc 3D lúc hình vẽ.
+
 ## Giao hàng
 - Nói thật phần chưa kiểm được, nhất là âm thanh chưa nghe bằng tai.
 - Không đưa tài liệu nội bộ ngân hàng hay dữ liệu khách hàng vào repo.
