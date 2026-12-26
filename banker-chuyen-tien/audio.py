@@ -57,7 +57,7 @@ while True:
     if t >= t1 and n % 8 == 0: add(music, t, sao(ch[0] + 12, B * 1.8), .06, -.2)
     n += 1
 for j, m in enumerate((53, 65, 69, 72, 77, 81, 84)): add(music, ket + .02 + j * .06, mari(m, 1.6) , .3, (j % 3 - 1) * .3)
-add(music, ket + .02, ghita((65, 69, 72, 77), .3, 1.4)); add(amb, 0, noise(D, 120, 700), .008)
+add(music, ket + .02, ghita((65, 69, 72, 77), .3, 1.4)); add(music, ket + .02, pad((53, 65, 69, 72, 77), 2.6), .22); add(amb, 0, noise(D, 120, 700), .008)
 # --- tiếng động ---
 def whoosh(at, d=.5, v=.3, lo=300, hi=3800, pan=0): q = tt(d); add(fx, at - d * .62, noise(d, lo, hi) * np.sin(np.pi * (q / d) ** 1.5) ** 2, v, pan)
 def pop(at, f=500, v=.25, pan=0): add(fx, at, sweep(f, f * 2.3, .09) * np.exp(-tt(.09) * 28), v, pan)
@@ -91,7 +91,7 @@ for k, t, v, p in ev["fx"]:
     elif k == "sap": thud(t, .5); add(fx, t, bell(60, .5), .14)
     elif k == "roi": slide(t, 1400, 500, max(.2, v), .07)
     elif k == "tich": add(fx, t, wood(1900), .2); add(fx, t + .03, bell(84 + int(p * 14), .4), .1 * v)
-    elif k == "cat": q = tt(max(.3, v)); u = q / q[-1]; add(fx, t, noise(q[-1] + 1 / SR, 150, 3800)[:len(q)] * u ** 1.6, .5); add(fx, t, sweep(140, 620, q[-1] + 1 / SR)[:len(q)] * u ** 1.5, .12)
+    elif k == "cat": q = tt(max(.3, v)); u = q / q[-1]; add(fx, t, noise(q[-1] + 1 / SR, 150, 3800)[:len(q)] * u ** 2.6, .24); add(fx, t, sweep(140, 620, q[-1] + 1 / SR)[:len(q)] * u ** 2, .05)
     elif k == "gio": q = tt(v); add(fx, t, noise(v, 200, 1500)[:len(q)] * np.sin(np.pi * q / v) ** .7, .3)
     elif k == "dapnhe": giay(t, .2, .2); pop(t, 480, .1)
     elif k == "nhan": add(fx, t, bell(84, .7), .17 * v); add(fx, t + .11, bell(91, .8), .17 * v)
@@ -102,7 +102,7 @@ v = np.interp(np.arange(int(len(v) / sr * SR)) / SR * sr, np.arange(len(v)), v);
 rms = lambda x: np.sqrt(np.mean(x ** 2)); act = np.abs(voice) > .02; voice *= .16 / rms(voice[act]); voice = np.tanh(voice * 1.25) / 1.25
 hop = 441; e = np.array([np.abs(voice[i:i + hop]).max() for i in range(0, N, hop)]); e = np.array([e[max(0, i - 8):i + 28].max() for i in range(len(e))]) > .03; k = np.hanning(25); e = np.convolve(e, k / k.sum(), "same"); duck = np.interp(np.arange(N), np.arange(len(e)) * hop, e)
 music, fx, amb = (b[:N] for b in (music, fx, amb)); music = music * (.055 / rms(music[act])) * 2.0; mg = 1 - .56 * duck; on = act
-bed = music * mg[:, None] + fx * (.6 - .24 * duck)[:, None] + amb; mix = bed + voice[:, None]; fade = np.clip((D - tt(D)) / .7, 0, 1)[:N]; mix[:len(fade)] *= fade[:, None]
+bed = music * mg[:, None] + fx * (.6 - .24 * duck)[:, None] + amb; mix = bed + voice[:, None]; fade = np.clip((D - tt(D)) / .45, 0, 1)[:N]; mix[:len(fade)] *= fade[:, None]
 print("giọng / nhạc khi có lời: %.1f dB" % (20 * np.log10(rms(voice[on]) / rms((music * mg[:, None]).mean(1)[on]))))
 mix = np.tanh(mix * 1.1); mix *= .89 / np.abs(mix).max()
 with wave.open(sys.argv[3], "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype("<i2").tobytes())
