@@ -21,7 +21,8 @@ const ve = (cam, target) => { const k = hien, n = (k + 1) % N; TG[n].n.visible =
   if (TG[k].p > .36) { cam2.copy(cam, false); cam2.position.z += D; cam2.updateMatrixWorld(); cam2.projectionMatrix.copy(cam.projectionMatrix); cam2.projectionMatrixInverse.copy(cam.projectionMatrixInverse); CUA.map.value = RT[1].texture; chieu(n, cam2, RT[0]); CUA.map.value = RT[0].texture; }
   chieu(k, cam, target); };
 const shoot = cineCamera(renderer, ve, camera, W, H);
-const update = t0 => { const t = ((t0 % VG) + VG) % VG; hien = Math.min(N - 1, t / T | 0); capNhat(t); const p = t / T - hien, w = TG[hien], tr = TG[(hien + 2) % N], z = lerp(tr.n.zc + D, w.n.zc, nhip(p)), k = Math.sin(p * Math.PI) ** 2, dau = hien % 2 ? -1 : 1;
+const LUI = .3;  // đổi thế giới trước khi ống kính chạm mặt cửa, không thì có khung con đen
+const update = t0 => { const t = ((t0 % VG) + VG) % VG; hien = Math.min(N - 1, t / T | 0); capNhat(t); const p = t / T - hien, w = TG[hien], tr = TG[(hien + 2) % N], z = LUI + lerp(tr.n.zc + D, w.n.zc, nhip(p)), k = Math.sin(p * Math.PI) ** 2, dau = hien % 2 ? -1 : 1;
   const P = V(.55 * k * dau * Math.sin(p * Math.PI), w.o.cao * k, z), l = V(0, lerp(0, w.o.nhin, k), z - 8).lerp(V(0, w.o.nhin, 0), k * ss(0, .3, p) * (1 - ss(.74, .97, p))); const xa = Math.max(2.2, z - 1.1), nx = z + D - 1.5;
   return { p: P, l, fov: 46, focus: lerp(xa, nx, ss(.82, .96, p)), ap: .05 * ss(.04, .3, p) * (1 - ss(.68, .8, p)) + .004, ex: 1.05, up: 0 }; };
 
@@ -30,6 +31,6 @@ const c = document.getElementById('c'), x = c.getContext('2d'); c.width = W; c.h
 const chu = (t, m, to) => { if (t < m.tu - .06 || t > m.het) return; const s = W / 720, ws = m.cau.split(' '), cỡ = (to ? 104 : 62) * s; x.font = `800 ${cỡ}px B`; x.textAlign = 'left'; x.textBaseline = 'alphabetic'; x.lineJoin = 'round'; const sp = cỡ * .36, rs = ws.map(q => x.measureText(q).width), tot = rs.reduce((a, b) => a + b, 0) + sp * (ws.length - 1); let X = (W - tot) / 2; const Y = H * .865;
   ws.forEach((q, i) => { const a = m.tu + (m.den - m.tu) * (m.k?.[i] ?? i / ws.length), e = clamp((t - a) / .16), out = clamp((m.het - t) / .14); if (e > 0) { const ng = q.toLowerCase().startsWith('ngáp') ? pulse(a, a + .32, m.het - .55, m.het - .15, t) : 0, g = 1 - (1 - e) ** 3; x.save(); x.globalAlpha = Math.min(1, e * 2) * out; x.translate(X + rs[i] / 2, Y + (1 - g) * 26 * s); x.scale(1 + .07 * ng + .1 * Math.sin(e * Math.PI), 1 + 1.05 * ng); x.lineWidth = cỡ * .2; x.strokeStyle = '#3a1230'; x.strokeText(q, -rs[i] / 2, 0); x.fillStyle = '#fff1d8'; x.fillText(q, -rs[i] / 2, 0); x.restore(); } X += rs[i] + sp; }); };
 window.INFO = { duration: VG, T, moc: MOC };
-window.draw = (t, n = 8) => { shoot(t, update, n, .55 / 30); x.drawImage(document.getElementById('g'), 0, 0, W, H); MOC.forEach((m, i) => chu(t, m, i === MOC.length - 1)); };
+window.draw = (t, n = 8) => { shoot(t + VG, update, n, .55 / 30); x.drawImage(document.getElementById('g'), 0, 0, W, H); MOC.forEach((m, i) => chu(t, m, i === MOC.length - 1)); };
 window.ready = document.fonts.load('800 60px B', 'Nồi cơm ngáp ổ').then(() => { for (const t of [0, 2, 5, 8]) shoot(t, update, 2, .01); return true; });
 if (location.hash !== '#render') window.ready.then(() => { const t0 = performance.now(), f = () => { draw((performance.now() - t0) / 1000 % VG, 1); requestAnimationFrame(f); }; f(); });
