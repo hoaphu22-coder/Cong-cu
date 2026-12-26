@@ -2,7 +2,7 @@
 import json
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
-D = 'node_modules/@fontsource/lora/files/lora-%s-700-normal.woff2'; out = {}; CHU = set('CỨ CỐ GẮNG 1% NGUY HIỂM MỘT TAY 0123456789?!“”') - {' '}
+D = 'node_modules/@fontsource/be-vietnam-pro/files/be-vietnam-pro-%s-800-normal.woff2'; out = {}; CHU = set('CỨ CỐ GẮNG 1% NGUY HIỂM MỘT TAY 0123456789?!“”') - {' '}
 for f in (TTFont(D % s) for s in ('latin', 'latin-ext', 'vietnamese')):
     m, g, k = f.getBestCmap(), f.getGlyphSet(), f['head'].unitsPerEm
     for c in CHU:
