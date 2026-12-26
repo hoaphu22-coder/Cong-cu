@@ -43,6 +43,7 @@ Chữ:
 - Phụ đề đặt thấp, khớp lời, không che nhân vật, không chữ nào đè chữ nào.
 - Tiêu đề mở đầu hiện nhanh rồi nhường chỗ. Không ghi số tập.
 - Chữ to, cân đối, đúng chính tả, không rớt một chữ xuống dòng, không tách từ ghép. Phụ đề không tô màu riêng từ khóa. Nhãn tên đặt cạnh đúng nhân vật.
+- Phông Gilroy bắt buộc khi làm cho ngân hàng, còn lại tự chọn (chốt 26/12/2026). Kho này không có file phông Gilroy: cần thì nói người dùng gửi hoặc làm trên máy tính.
 
 Lời và tiếng:
 - Kể chuyện thân thiện, xưng "mình", gọi "bạn", từ dễ hiểu, có nhấn nhá, không đều đều. Câu kết riêng cho từng clip, không nói quá, không khẩu hiệu.

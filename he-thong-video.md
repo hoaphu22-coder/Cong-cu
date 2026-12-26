@@ -129,4 +129,4 @@ Người tự dựng bằng khối · mắt ghê · ảnh thật ghép hoạt h�
 ## 12. Công cụ
 - Mặc định: three.js trên cloud, miễn phí. Bộ hiệu ứng có sẵn là điểm bắt đầu, không phải kiểu hình: dùng lại mã, không dùng lại vẻ ngoài.
 - Cảnh cần người thật hoặc kiểu Pixar: mã không đạt, cần công cụ tạo video AI (Canva). Tốn hạn mức nên hỏi người dùng trước.
-- Hai mã kiểu mở đầu còn lại và bảng `da-dang.md` chỉ có trên máy tính, chưa chép được. Đừng bịa, dùng danh sách ở mục 4.
+- Định nghĩa gốc các mã kiểu mở đầu H4–H6 và bảng `da-dang.md` chỉ có trên máy tính, chưa chép được. Đừng bịa, dùng danh sách ở mục 4.
