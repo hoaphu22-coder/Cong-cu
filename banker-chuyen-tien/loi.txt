@@ -1,11 +1,11 @@
-Tiền muốn ra nước ngoài, cũng phải làm thủ tục bay!
-Cô Hoa sắp tới hạn đóng học phí cho con du học. Queenie chỉ cô làm luôn trên điện thoại.
-Cửa một, người nhận. Tên phải gõ y như trong giấy báo học phí.
-Cửa hai, mã SWIFT. Nó giống mã sân bay, chỉ đúng ngân hàng cần tới.
-Cửa ba, mục đích chuyển tiền, kèm hồ sơ. Coi như hộ chiếu của khoản tiền này.
-Rồi, bay thôi! Ủa, sao đứng lại?
-Thì ra tên trường gõ thiếu một chữ. Sai vậy thôi, tiền có thể bị giữ lại, hoặc quay đầu về.
-Sửa cho đúng, dò thêm một lượt, rồi mới bấm xác nhận.
-Cất cánh!
-Vài ngày sau, con nhắn: “Má ơi, trường nhận được rồi!”
-Mỗi app mỗi khác, chỗ nào chưa chắc thì hỏi banker nha. Ghi đúng địa chỉ, xa mấy cũng tới.
+Tiền muốn ra nước ngoài, cũng phải làm thủ tục bay! +0.15
+Cô Hoa sắp tới hạn đóng học phí cho con du học. App của cô có mục này, nên Queenie chỉ cô làm luôn. | Cô Hoa sắp tới hạn đóng học phí cho con du học. Ép của cô có mục này, nên Queenie chỉ cô làm luôn.
+Cửa một, người nhận, ở đây là trường của con. Tên phải gõ y như trong giấy báo học phí.
+Cửa hai, mã SWIFT, giống mã sân bay, chỉ ra ngân hàng nhận. Còn số tài khoản là đúng chỗ tiền đáp xuống. | Cửa hai, mã Swift, giống mã sân bay, chỉ ra ngân hàng nhận. Còn số tài khoản là đúng chỗ tiền đáp xuống.
+Cửa ba, mục đích chuyển tiền, kèm hồ sơ như giấy báo học phí. Ngân hàng xem đủ mới cho bay. +0.1
+Rồi, bay thôi! Khoan, để Queenie dò lại đã. +0.1
+Tên trường gõ thiếu một chữ nè. Lỡ gửi đi, tiền có thể bị giữ lại, hoặc bị trả về.
+Sửa cho đúng, ghi thêm mã sinh viên, dò một lượt nữa rồi mới bấm xác nhận. +0.25
+Cất cánh! +0.7
+Vài ngày sau, con nhắn: “Má ơi, trường nhận được rồi!” +0.3
+Mỗi app mỗi khác, chỗ nào chưa chắc, bạn cứ hỏi banker nha. Dò kỹ một chút, tiền tới nơi, mình cũng nhẹ lòng. | Mỗi ép mỗi khác, chỗ nào chưa chắc, bạn cứ hỏi banker nha. Dò kỹ một chút, tiền tới nơi, mình cũng nhẹ lòng.

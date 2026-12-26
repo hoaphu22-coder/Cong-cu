@@ -11,17 +11,20 @@
 - Phụ đề: chữ xanh đậm trên cuống vé trắng có răng cưa. Chưa clip nào dùng.
 - Khác clip học phí du học trên máy tính: không địa cầu, không chữ đổ thác.
 
+## Lời đã sửa sau khi Claude thứ hai soát nghiệp vụ
+Mã SWIFT chỉ ngân hàng, còn số tài khoản (hoặc IBAN) mới là chỗ tiền tới. App không tự dò tên sai: Queenie là người dò ra. Người nhận là trường, tên theo dòng người thụ hưởng. Thêm mã sinh viên.
+
 ## Hình theo câu
 | Câu | Ai làm gì, gây ra gì, nối bằng gì |
 |---|---|
-| 1 | Bảng lật chữ sân bay lạch cạch ra chữ, máy bay giấy lượn qua ống kính rồi bay vào phòng giao dịch |
-| 2 | Cô Hoa lo lắng, Queenie chỉ vào điện thoại; máy lao vào màn hình, app hoá sân bay tí hon |
+| 1 | Bảng lật chữ sân bay lạch cạch ra chữ, máy bay giấy lượn qua ống kính vào phòng giao dịch |
+| 2 | Cô Hoa lo, Queenie chỉ vào điện thoại; máy lao vào màn hình, app hoá sân bay tí hon |
 | 3 | Tờ lệnh gấp thành máy bay giấy; ở cửa một, tên trường in lên cánh |
-| 4 | Cửa hai: thẻ mã SWIFT đeo vào máy bay như thẻ hành lý |
-| 5 | Cửa ba: hộ chiếu mở ra, giấy báo học phí kẹp vào, dấu đóng xuống |
-| 6 | Máy bay lấy đà chạy; thanh chắn sập xuống, máy bay thắng gấp |
-| 7 | Bảng tên trường nhấp nháy đúng ô bị thiếu chữ |
-| 8 | Chữ thiếu bay vào ô trống; cô dò lại từng dòng; ngón tay bấm xác nhận |
-| 9 | Thanh chắn mở, máy bay cất cánh xuyên cửa sổ |
-| 10 | Bay qua mây tới cửa sổ phòng trọ mùa đông, đáp vào tay con; tin nhắn hiện lên |
+| 4 | Cửa hai: thẻ mã SWIFT đeo vào máy bay như thẻ hành lý; vệt đường băng hiện số tài khoản |
+| 5 | Cửa ba: hồ sơ mở ra, giấy báo học phí kẹp vào, dấu đóng xuống |
+| 6 | Máy bay lấy đà chạy; Queenie tí hon hạ thanh chắn, máy bay thắng gấp |
+| 7 | Kính lúp của Queenie rọi vào tên trường, lộ ô thiếu chữ |
+| 8 | Chữ thiếu rơi vào ô trống; mã sinh viên dán lên đuôi; dò từng dòng; ngón tay bấm xác nhận |
+| 9 | Thanh chắn mở, máy bay cất cánh xuyên cửa sổ vào mây |
+| 10 | Bay tới cửa sổ phòng trọ mùa đông, đáp vào tay con; tin nhắn hiện lên |
 | 11 | Cô và Queenie mừng ở quầy; máy bay lượn về đúng chỗ mở đầu |
