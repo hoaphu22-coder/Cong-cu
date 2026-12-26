@@ -68,6 +68,17 @@ Từ một clip 3D giải thích chuyện khách sạn (135 giây, 55 lần cắ
 - Phụ đề một dòng ngắn, chữ đang đọc nằm trong ô trắng, số và từ khóa màu vàng (người dùng không muốn tô màu riêng từ khóa, đừng áp dụng phần này).
 - Kết: gói lại một câu dễ nhớ, rồi hỏi người xem một câu có hai phía.
 
+Từ hai clip hoạt hình hài công sở (ngủ trưa 56 giây, trễ giờ làm 45 giây; không lời, chỉ diễn). Nhiều khả năng hình do AI tạo video sinh ra (số đồng hồ nhảy sai "12:98:59"), không phải dựng bằng mã:
+- Máy quay đứng ở chỗ đồ vật nhìn ra: trong hộp cơm (4–6 giây), trong ngăn kéo bàn (9–10 giây), dưới gầm giường xếp. Vành miệng đồ vật thành khung hình.
+- Đổi cảnh bằng chính vật đang được lấy: nắp hộp hồng đậy kín ống kính rồi mở ra cảnh khác, gối trắng trùm ống kính rồi thành gối trên tay. Không cần hiệu ứng chuyển cảnh.
+- Phóng đại cơ thể theo cảm xúc: tay kéo dài thành dây khi rút giường, má phồng to khi ăn, người bẹp trên gối rồi nảy lại, áo phao xẹp xuống sàn khi hụt tàu.
+- Ống kính mắt cá (góc rất rộng, cong mép) cho cảnh hài và cảnh chạy; mặt sát ống kính, nền lao vùn vụt.
+- Một khung trắng đen kiểu mực đúng lúc va chạm, chớp một nhịp rồi trả màu.
+- Mỗi khoảng 2–3 giây một việc mới, có đứng yên một nhịp trước khi bùng nổ. Chỉ một mục tiêu cho cả clip (ngủ trưa, kịp giờ) nên tắt tiếng vẫn hiểu.
+- Kết bằng cú lật: linh hồn cả văn phòng đều đang ngủ, camera sếp thấy hết, rồi sếp cũng ngủ; chấm công kịp giờ nhưng tay trống, ly sữa đậu nành đã văng mất.
+- Mã 3D làm được: góc máy trong đồ vật, vật che ống kính, mắt cá, kéo giãn, khung mực. Mã không đạt được: da, tóc, vải, nét mặt mịn như phim. Muốn hình cỡ đó thì phải dùng AI tạo video.
+- Canva đã kết nối có công cụ tạo video AI (mỗi lần 5–15 giây, có kiểu hoạt hình, nhận ảnh nhân vật làm mẫu). Dùng là tốn hạn mức AI của người dùng: phải hỏi và được đồng ý từng lần, không tự chạy.
+
 ## Máy quay điện ảnh (mẫu: `dom-dom/`)
 - `dom-dom/may.js` dùng lại được cho clip khác: gộp 10 khung con mỗi khung để có nhòe chuyển động và xóa phông thật, tỏa sáng, chỉnh màu. Mỗi cảnh trả về vị trí máy, điểm nhìn, điểm nét, khẩu độ, lóe và `up` (đẩy hình lên chừa chỗ phụ đề).
 - Chuyển cảnh: lao xuyên vào vật rồi ra thế giới khác, lia nhanh cùng chiều ở hai đầu chỗ cắt, đổi nét xa gần, cẩu máy. Mỗi kiểu một lần, có lý do theo lời.
