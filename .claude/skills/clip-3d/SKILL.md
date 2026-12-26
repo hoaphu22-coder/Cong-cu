@@ -11,8 +11,24 @@ Mẫu chạy được: `bo-nong-dap-xe/3d/` (`scene.js` là cảnh, `render.js` 
 0. Đọc `he-thong-video.md`, làm mục 3: ba ý, chọn một, ghi phiếu ý tưởng và bảng kịch bản hình vào `kich-ban.md` trong thư mục clip. Dựng thử 8–10 giây đoạn khó nhất, tự so với clip mẫu được khen.
 1. Viết câu chuyện một đoạn ngắn: ai, muốn gì, chuyện bất ngờ gì, kết ra sao. Có giọng đọc thì lấy mốc giây của từng câu làm mốc cảnh.
 2. Chụp khoảng 12 khung rải đều, ghép lưới, xem, sửa.
-3. Clip tới 60 giây: làm trọn, tự soát, cho Claude thứ hai soát chéo tới khi sạch lỗi, rồi mới gửi bản nhẹ. Dài hơn: gửi mẫu 10–15 giây trước.
+3. Clip tới 60 giây: làm trọn, soát theo mục "Soát trước khi xuất", xuất bản nhẹ, soát lượt hai, rồi gửi. Dài hơn: gửi mẫu 10–15 giây trước.
 4. Xem lưới lại (dày hơn ở đoạn hành động nhanh), kiểm tra độ dài và âm lượng. Người dùng góp ý xong mới xuất bản cuối.
+
+## Soát trước khi xuất
+Sửa trên ảnh chụp mất vài giây, sửa sau khi xuất mất 13 phút. Clip chuyển tiền phải xuất ba lần vì bỏ qua bước này.
+1. Chạy `.claude/skills/clip-3d/soat-truoc.sh <thư mục clip> <tạm>`. `render.js` phải ghi `INFO.cuts` vào `info.json` như `banker-chuyen-tien`.
+2. Xem hết mọi ảnh `deu-*` và `cat-*`, không xem lưới nhỏ thay cho khung lớn. Đưa cùng bộ ảnh cho Claude thứ hai kèm bảng soát dưới đây.
+3. Sửa hết một lượt, chạy lại công cụ, rồi mới xuất cả clip.
+
+Bảng soát, rút từ lỗi thật đã mắc:
+- Đồ cầm: điện thoại, con dấu, kính lúp, tờ giấy. Có thấy nắm tay không, tay có xuyên qua đồ không, đồ có rời tay lúc đang hành động không. Phóng to khung giữa động tác.
+- Tay: cổ tay áo nằm đúng phía cẳng tay, không lộn ngược; tay không che mắt; đổi tư thế phải có vài khung chuyển.
+- Vật bay: không đâm vào người, không đè lên chữ, không đổi chỗ hay cỡ trong một khung ở chỗ chuyển cảnh.
+- Chữ trên hình: không sát mép, không bị tay hay vật che, dấu mộc không đè chữ khác.
+- Nhân vật: không bị cắt nửa người ở mép khung; nét mặt hợp lời (nói chuyện xấu thì không cười); không đứng yên quá 2 giây.
+- Chuyển cảnh: vật không biến mất trong một khung, không trắng xóa hai lần liền.
+- Nghĩa: người tắt tiếng có hiểu nhầm không (ví dụ tiền tới trường mà trông như con nhận tiền).
+- Tiếng: từng câu ngắn phải to hơn tiếng động rõ rệt; chữ phụ đề không sáng sớm hơn tiếng.
 
 ## Hình
 - Cả clip một phong cách. Một thế giới liền mạch có tiền cảnh, trung cảnh, hậu cảnh; tránh đặt vật trước bức tường trống.
