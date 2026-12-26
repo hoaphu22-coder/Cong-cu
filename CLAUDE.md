@@ -2,16 +2,32 @@
 
 Người dùng không rành kỹ thuật và chỉ nhắn yêu cầu bằng lời thường, có khi một câu ngắn hoặc một link. Tự hiểu, tự làm trọn. Không bắt điền mẫu, không bắt nhớ lệnh, tên skill hay cú pháp. Trả lời tiếng Việt, ngắn, dễ hiểu.
 
+## Trước khi làm clip
+Đọc `he-thong-video.md` và làm đủ mục 3 "Bước sáng tạo bắt buộc" trước khi viết mã. Người dùng đã chê "copy là chính", "học rồi để đó": không có phiếu ý tưởng thì chưa được dựng.
+
 ## Khi nhận yêu cầu làm clip
 - Dùng skill `clip-3d` nếu người dùng không nói kiểu khác.
 - Phần không nói thì tự chọn: khổ dọc 9:16, 30–60 giây, có giọng Mỹ Duyên, phụ đề, nhạc. Chỉ hỏi khi thiếu thì chắc chắn làm sai, và hỏi một lần duy nhất.
 - Làm một mạch: lời, giọng, hình, tự soát, Claude thứ hai soát chéo, sửa tới sạch lỗi, rồi mới gửi bản nhẹ cả clip. Người dùng góp ý một lượt, sửa xong mới xuất bản 1080p. Clip trên 60 giây thì gửi mẫu 10–15 giây trước.
 - Có link hoặc file clip mẫu: học theo mục "Học clip mẫu" trong skill, rồi áp dụng ngay vào clip đang làm.
 
+## Khi nhận yêu cầu làm slide
+Dùng skill `lam-slide`. Slide và clip là hai việc riêng, không lẫn quy tắc của nhau.
+
+## Nguyên tắc chung
+- Mặc định suy nghĩ kỹ, không đợi dặn. Đọc hết nguồn người dùng đưa rồi mới làm, bám sát nguồn.
+- Tự làm, tự kiểm xong mới báo. Xong thì tóm tắt đổi gì, gửi file nào. Chỉ sửa phần được yêu cầu, giữ nguyên phần còn lại.
+- "Học là phải áp dụng. Ko lý thuyết rồi quên." Điều gì bị nhắc lần hai thì ghi vào đây. Cần chuyện cũ thì tự tìm trong các phiên trước, không bắt người dùng kể lại.
+- Tốn tiền, tốn hạn mức, đăng ký hay cài thứ có phí: hỏi thật kỹ trước, tuyệt đối không tự làm. Ưu tiên đồ miễn phí.
+- Không cài, không chạy thứ có nguy cơ virus, mất dữ liệu, chiếm quyền máy.
+- Hỏi trước khi xoá hay ghi đè file của người dùng. Riêng bản cũ của cùng một clip thì xoá, chỉ giữ bản cuối.
+- Cấm gửi cho Codex (OpenAI) hay đưa lên web công khai: dữ liệu khách hàng, số liệu nội bộ, tài liệu ngân hàng và nội dung rút ra từ chúng. Không chắc thì không gửi.
+
 ## Người dùng đã dặn
 Hình:
 - Một phong cách xuyên suốt một clip, không lúc 3D lúc hình vẽ. Không chèn ảnh thật vào clip hoạt hình.
-- Mỗi clip khác clip trước: kiểu hình, phụ đề, chuyển cảnh, câu kết. Xem `da-lam.md` trước khi chọn.
+- Học cách làm, không chép ý: "Tuyệt đối ko dc copy, phải sáng tạo". Cảnh phù hợp Việt Nam.
+- Mười clip liên tiếp không trùng phong cách, màu nền, hiệu ứng, màu chữ, minh họa, phụ đề, chuyển cảnh, câu kết. Xem `da-lam.md` trước khi chọn.
 - Nhân vật phải diễn, cảnh phải có việc xảy ra. Bị chê nặng: "như ảnh 3D tĩnh", góc máy cứ nghiêng một bên, chuyển cảnh không mượt, một cảnh mà nhiều góc nhìn kỳ cục.
 - Hình phải ăn khớp với lời đang đọc và người xem hiểu ngay vì sao có nó.
 - Vật phải dễ nhận ra, màu đúng thực tế.
@@ -21,15 +37,17 @@ Hình:
 - Kênh "Chuyện Banker": nhân vật chính Queenie (tóc nâu cột lệch, hoa trắng, vest xanh, nơ đỏ, bảng tên), giọng Mỹ Duyên. Không nêu tên ngân hàng, lãi suất; không có cảnh khách tặng quà nhân viên; không ghi số tập. Nhắc xin duyệt truyền thông trước khi đăng.
 - Kênh sách: người dùng muốn "vừa hiện đại vừa pro" theo clip mẫu Xuân Diệu của kênh Cái Gì Cũng Biết. Kiểu này là tranh minh họa phẳng nhiều lớp có chuyển động, không phải 3D. Dùng bộ vẽ `ong-gia-bien-ca/ve.js` và mục "Tranh minh họa kênh sách" trong skill. Chưa có tên kênh: đừng tự đặt tên lên hình.
 - Clip ngân hàng phải đúng nghề: khách tới quầy là người gửi khoản tiền lớn, người rút tiết kiệm, kế toán công ty tới giao dịch (không dùng chị bán bún, anh bán hàng làm khách). Không ghi chữ "tiền lớn" lên hình. Kế toán tới giao dịch, không ôm chứng từ. Banker làm việc trên máy tính: gõ máy, đối chiếu dữ liệu, tra soát, chấm báo cáo; ít sổ sách, giấy tờ. Màn hình máy tính luôn quay về người gõ: quay từ trước thì thấy lưng màn hình, muốn cho thấy màn hình thì đặt máy quay sau vai người gõ. Ngày cuối năm: má nhắn khoảng 20 giờ, khớp sổ xong khoảng 21 giờ.
-- Hiệu ứng phải thấy rõ là hơn clip cũ. Dùng bộ `banker-thang-12/xin.js`: chữ khối nện xuống theo từ đang đọc, tia lửa, vòng xung kích, sàn gương, máy lao vào vật rồi ra cảnh khác, khung hình chia dải.
+- Hiệu ứng phải thấy rõ là hơn clip cũ, và mỗi clip có ít nhất hai hiệu ứng chưa từng dùng. Bộ `banker-thang-12/xin.js` là mã để dựa vào, không bê nguyên sang clip mới: chữ khối nện xuống theo từ đang đọc, tia lửa, vòng xung kích, sàn gương, máy lao vào vật rồi ra cảnh khác, khung hình chia dải.
 
 Chữ:
 - Phụ đề đặt thấp, khớp lời, không che nhân vật, không chữ nào đè chữ nào.
 - Tiêu đề mở đầu hiện nhanh rồi nhường chỗ. Không ghi số tập.
+- Chữ to, cân đối, đúng chính tả, không rớt một chữ xuống dòng, không tách từ ghép. Phụ đề không tô màu riêng từ khóa. Nhãn tên đặt cạnh đúng nhân vật.
 
 Lời và tiếng:
 - Kể chuyện thân thiện, xưng "mình", gọi "bạn", từ dễ hiểu, có nhấn nhá, không đều đều. Câu kết riêng cho từng clip, không nói quá, không khẩu hiệu.
 - Giọng đọc phải tươi, có sức sống. Người dùng chê giọng nam Đức Trí ở clip gan là "buồn ngủ quá": không dùng lại. Chọn giọng theo độ sôi nổi, không chỉ theo độ rõ; đổi giọng mới thì gửi mẫu ngắn cho người dùng nghe trước khi dựng cả clip. Giọng nam người dùng đã chọn: Hải Đăng và Adam.
+- Từ tiếng Anh, tên riêng đọc chuẩn quốc tế; từ khó thì cho người dùng nghe trước. AI đọc "ây ai".
 - Không bịa số liệu. Kiến thức phải kiểm chứng.
 - Nhạc sôi động vừa đủ, luôn nhỏ hơn giọng. Người dùng chê "chưa sôi động" thì chỉnh bài đang dùng, không tự đổi bài khác.
 

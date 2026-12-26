@@ -8,6 +8,7 @@ description: Dựng clip hoạt hình 3D bằng three.js (nhân vật biết di�
 Mẫu chạy được: `bo-nong-dap-xe/3d/` (`scene.js` là cảnh, `render.js` xuất phim) và `bo-nong-dap-xe/audio.py` (nhạc, tiếng động). Đọc mẫu trước, chép khung kỹ thuật, nhưng nghĩ nhân vật, bối cảnh, màu và góc máy mới cho mỗi clip.
 
 ## Thứ tự làm
+0. Đọc `he-thong-video.md`, làm mục 3: ba ý, chọn một, ghi phiếu ý tưởng và bảng kịch bản hình vào `kich-ban.md` trong thư mục clip. Dựng thử 8–10 giây đoạn khó nhất, tự so với clip mẫu được khen.
 1. Viết câu chuyện một đoạn ngắn: ai, muốn gì, chuyện bất ngờ gì, kết ra sao. Có giọng đọc thì lấy mốc giây của từng câu làm mốc cảnh.
 2. Chụp khoảng 12 khung rải đều, ghép lưới, xem, sửa.
 3. Clip tới 60 giây: làm trọn, tự soát, cho Claude thứ hai soát chéo tới khi sạch lỗi, rồi mới gửi bản nhẹ. Dài hơn: gửi mẫu 10–15 giây trước.
@@ -16,7 +17,7 @@ Mẫu chạy được: `bo-nong-dap-xe/3d/` (`scene.js` là cảnh, `render.js` 
 ## Hình
 - Cả clip một phong cách. Một thế giới liền mạch có tiền cảnh, trung cảnh, hậu cảnh; tránh đặt vật trước bức tường trống.
 - Nhân vật luôn làm một việc có mục đích, có lấy đà, va chạm, phản ứng nét mặt. Không lấy lắc lư hay khói bay làm chuyển động chính.
-- Mỗi cảnh một góc máy có lý do: giới thiệu, cận chi tiết, cận mặt, toàn cảnh hành động, kết. Đổi cảnh bằng cắt dứt khoát, không mờ chồng.
+- Mỗi cảnh một góc máy có lý do: giới thiệu, cận chi tiết, cận mặt, toàn cảnh hành động, kết. Đổi cảnh bằng nối khớp (mã N trong `he-thong-video.md`, ít nhất hai lần mỗi clip) hoặc cắt dứt khoát, không mờ chồng.
 - Ánh sáng: một nguồn chính có bóng đổ, một nguồn viền ngược sáng, ánh sáng nền nhẹ. Màu trời, sương và biển cùng một bảng màu.
 - Có chữ thì chừa chỗ ngay từ khi đặt máy quay. Chữ không đè chữ, không che mặt nhân vật.
 
@@ -64,7 +65,7 @@ Từ một clip 3D giải thích chuyện khách sạn (135 giây, 55 lần cắ
 - Đổi cỡ cảnh liên tục: cận mặt, cả phòng, cả thành phố. Máy lao nhanh có nhòe chuyển động để nối sang cảnh sau.
 - Nhân vật thân tròn như lật đật, mặt đơn giản, một bộ đồng phục cho mỗi vai: dựng dễ mà nhận ra ngay.
 - Ánh sáng đi từ ban ngày, hoàng hôn tới đêm theo mạch chuyện. Tông xanh ngọc và cam, tối bốn góc.
-- Phụ đề một dòng ngắn, chữ đang đọc nằm trong ô trắng, số và từ khóa màu vàng.
+- Phụ đề một dòng ngắn, chữ đang đọc nằm trong ô trắng, số và từ khóa màu vàng (người dùng không muốn tô màu riêng từ khóa, đừng áp dụng phần này).
 - Kết: gói lại một câu dễ nhớ, rồi hỏi người xem một câu có hai phía.
 
 ## Máy quay điện ảnh (mẫu: `dom-dom/`)

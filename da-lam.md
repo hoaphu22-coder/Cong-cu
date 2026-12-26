@@ -1,5 +1,7 @@
 # Clip đã làm
 
+Từ 27/12/2026, dòng mới ghi thêm vào cột "Kiểu hình": trường phái, kiểu mở đầu, mã N và T đã dùng (xem `he-thong-video.md`).
+
 | Clip | Kiểu hình | Bối cảnh, màu | Phụ đề | Kết |
 |---|---|---|---|---|
 | Bồ nông đạp xe | 3D đồ chơi bóng mịn | Đường biển hoàng hôn, tím cam | Không | Đạp xe về phía mặt trời lặn, chiếc lông rơi lại |
@@ -8,3 +10,16 @@
 | Vì sao bẻ khớp kêu rắc? (bản nhẹ, chờ góp ý; giọng nam Adam) | 3D bóng, viền sáng, sàn phản chiếu, tia lửa, sóng xung kích | Phòng lab tối, mỗi ý một màu nền; bạn xương Cốt đội nón đỏ | Chữ trắng viền đậm, từ đang đọc phóng to phát sáng vàng | Rủ người xem đứng dậy vươn vai nghe "rắc" |
 | Tháng 12 của banker, kênh Chuyện Banker (bản nhẹ, chưa xuất 1080p; giọng Mỹ Duyên) | 3D hoạt hình ấm, nhân vật gốc của kênh phồng thành 3D, chữ khối nện xuống, phím máy tính bay, ba khung chia ngang, pháo hoa | Phòng giao dịch ngày, chiều, đêm; bến biển pháo hoa | Chữ trắng viền xanh đậm, từ chưa đọc mờ, từ đang đọc nảy nhẹ | Queenie hỏi nhỏ "Tháng mười hai của bạn, bận cỡ nào?" |
 | Ông già và biển cả, kênh sách (bản nhẹ, chờ góp ý; giọng Mỹ Duyên) | Tranh minh họa phẳng nhiều lớp, hạt giấy, chữ có chân | Biển bình minh, đêm, hoàng hôn, tím; bàn gỗ có cuốn sách | Chữ kem, nét gạch chân đỏ chạy theo chữ đang đọc | Gấp sách lại, hỏi "có lần nào bạn về tay không, mà vẫn thấy mình không thua?" |
+
+## Đã làm trên máy tính, đừng lặp lại
+| Clip | Kiểu hình đã dùng |
+|---|---|
+| Chuối làm chín trái cây | 3D trái cây có mặt; bếp ngày, phố đèn đêm; đô-mi-nô, máy đếm, khán giả vỗ tay |
+| Cắt hành cay mắt | Đồ họa phẳng phát sáng, tím đêm, chanh, hồng; lặn vào tế bào |
+| Chuyện Banker, cuốn sổ tiết kiệm đầu tiên | Livestream, phố đêm, đồng lúa; quầng đèn nở thành phố |
+| Chuyện Banker, rút tiền bằng QR | Nhại phim điện ảnh; bến ghe; màn hình ứng dụng lớn |
+| Chuyện Banker, tài khoản doanh nghiệp | Toà nhà kính, xanh đêm và vàng; phóng xuyên cửa sổ |
+| Chuyện Banker, trích nợ tự động | Bình luận viên cuộc đua trên bản đồ trò chơi |
+| Chuyện Banker, học phí du học | Sảnh sáng, địa cầu, chữ đổ thác |
+| Một ngày tử tế | Mặt bàn gỗ dài là cả một ngày; bản khác là người giấy, tờ giấy đỏ đổi dáng |
+| Vì sao khớp gối cần vận động | Trùng chủ đề với clip bẻ khớp ở kho này |
