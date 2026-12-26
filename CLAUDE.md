@@ -26,6 +26,7 @@ Hình:
 Chữ:
 - Phụ đề đặt thấp, khớp lời, không che nhân vật, không chữ nào đè chữ nào.
 - Tiêu đề mở đầu hiện nhanh rồi nhường chỗ. Không ghi số tập.
+- Ảnh bìa clip (thumbnail) phải ăn khớp nội dung: nhìn là biết clip nói gì, dùng đúng vật, nhân vật và màu trong clip, chữ nói đúng ý chính, không chung chung, không hứa điều clip không có. Người dùng lấy clip AI hackathon làm ví dụ; clip đó không có trong repo, chưa xem được ảnh bìa của nó.
 
 Lời và tiếng:
 - Kể chuyện thân thiện, xưng "mình", gọi "bạn", từ dễ hiểu, có nhấn nhá, không đều đều. Câu kết riêng cho từng clip, không nói quá, không khẩu hiệu.
