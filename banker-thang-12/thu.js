@@ -1,0 +1,8 @@
+import * as THREE from 'three';
+import * as D from './do.js'; const { V, scene, shoot, nguoi, DV, add, pm, key, hemi, lazy, W, H, renderer } = D;
+scene.background = new THREE.Color('#d8c0a0'); scene.environmentIntensity = .3; add(scene, new THREE.PlaneGeometry(60, 60), '#c9a27c', [0, 0, 0], 1, [-Math.PI / 2, 0, 0]); key.position.set(-4, 8, 8);
+const L = ['queen', 'ut', 'hung', 'nam', 'linh', 'ong', 'be'].map(k => nguoi(scene, DV[k]));
+const E = [{ mouth: 'cuoi', R: V(.36, 1.0, .12), L: V(-.36, 1.0, .12) }, { yaw: .6, mouth: 'toe', R: V(.6, 2.1, .3), L: V(-.3, 1.2, .25) }, { yaw: -1.5, L: V(-.36, 1.0, .1), R: V(.36, 1.0, .1) }, { yaw: Math.PI - .4 }, { mouth: 'toe' }, { yaw: .5, eye: 'cuoi', mouth: 'toe' }];
+const cv = document.getElementById('c'); cv.width = W; cv.height = H; const X = cv.getContext('2d');
+window.draw = (t, N) => { const n = Math.floor(t); shoot(t, u => { L.forEach((q, i) => q.g.visible = n < 6 ? i === 0 : true); if (n < 6) L[0].set(.5, E[n]); else L.forEach((q, i) => q.set(.5, { p: V((i % 3 - 1) * 1.45, i > 2 ? 0 : 0, i > 2 ? -2.2 : 0), ...(i > 2 ? { p: V((i % 3 - 1) * 1.45, 1.9, -2.2) } : {}), mouth: ['cuoi', 'toe', 'noi'][i % 3] })); return n < 4 ? { p: V(0, 1.6, 7.2), l: V(0, 1.42, 0), fov: 27, ap: 0 } : n < 6 ? { p: V(0, 2.3, 3.4), l: V(.05, 2.22, 0), fov: 27, ap: 0 } : { p: V(0, 3, 11), l: V(0, 2.4, 0), fov: 34, ap: 0 }; }, N, 0); renderer.getContext().finish(); X.drawImage(renderer.domElement, 0, 0); };
+window.INFO = { duration: 7, cuts: [] }; window.ready = document.fonts.load('800 40px B', 'QUEENIE').then(() => { lazy.forEach(f => f()); return true; });
