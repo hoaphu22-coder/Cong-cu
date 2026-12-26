@@ -79,6 +79,8 @@ Từ hai clip hoạt hình hài công sở (ngủ trưa 56 giây, trễ giờ l�
 - Mã 3D làm được: góc máy trong đồ vật, vật che ống kính, mắt cá, kéo giãn, khung mực. Mã không đạt được: da, tóc, vải, nét mặt mịn như phim. Muốn hình cỡ đó thì phải dùng AI tạo video.
 - Canva đã kết nối có công cụ tạo video AI (mỗi lần 5–15 giây, có kiểu hoạt hình, nhận ảnh nhân vật làm mẫu). Dùng là tốn hạn mức AI của người dùng: phải hỏi và được đồng ý từng lần, không tự chạy.
 
+Đã thử Canva một lần (26/12/2026, mèo ngủ trưa trên võng, 10 giây): lông, ánh sáng, sân nhà Việt Nam cỡ phim hoạt hình, khoảng 1–2 phút là xong, bản tải về 768×1344. Cách ra lệnh hiệu quả: tự tạo ảnh mẫu nhân vật và bối cảnh, 3 cảnh, mỗi cảnh một hành động và một cú máy, kiểu `3d-render`, động cơ `h3max`. Tiếng nhỏ (-23,6 LUFS), phải chỉnh lên -14. Tải file cần mạng `media.canva.com` (đã mở).
+
 Công cụ OpenMotion (`nexu-io/openmotion`, người dùng gửi clip giới thiệu): phần mềm miễn phí, tách video mẫu thành từng cảnh rồi dựng lại bằng HTML. Hợp với clip chữ, biểu đồ, giới thiệu sản phẩm; không tạo được nhân vật hoạt hình mịn như phim. Chưa cài. Các mô hình tạo ảnh, video đi kèm tính tiền riêng.
 
 ## Máy quay điện ảnh (mẫu: `dom-dom/`)

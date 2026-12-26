@@ -48,6 +48,10 @@ Mẫu cách nghĩ, không dùng lại y nguyên:
 - Con số quan trọng phải nổi bật khi hiện ra.
 - Bìa và trang mở chương độc đáo. Bìa, cảm ơn, kết luận: tinh tế, sang trọng, không phô trương.
 - Tôn trọng chế độ giảm chuyển động của máy.
+- Mỗi slide một chuyển động chính lấy từ nội dung, các chuyển động khác chỉ phụ họa. Mờ dần rồi trồi lên không tính là ý tưởng.
+- Nhịp: phản hồi khi bấm 0,1–0,15 giây; đổi trạng thái nhỏ 0,15–0,3; đổi bố cục 0,3–0,5; khoảnh khắc chính 0,5–0,8. Rời đi nhanh hơn đi vào. Vào nhanh rồi hãm êm: `cubic-bezier(0.16, 1, 0.3, 1)`, không chạy đều đều; chỉ nảy khi vật ngoài đời có nảy.
+- Đổi trạng thái thì giữ vật cũ biến thành vật mới (thẻ phóng to thành trang, số cũ lăn thành số mới), không xóa hết rồi hiện lại.
+- Nhấn một ý: làm mờ các ý còn lại, ý đang nói sáng và to hơn.
 
 ## 5. Thương hiệu
 - Có logo thì dùng file gốc, đặt phía trên, chừa vùng trống quanh logo. Không vẽ lại, không lấy logo đơn vị khác.
@@ -72,8 +76,8 @@ Người dùng đòi PowerPoint thì xuất `.pptx` sửa được. Không nói 
 2. Đọc nguồn, tra số liệu nếu cần, ghi nguồn.
 3. Điền bảng 5 mục, đối chiếu `da-dung.md`.
 4. Bộ trên 10 slide: gửi bìa và 2 slide nội dung cho xem trước. Bộ ngắn: làm trọn.
-5. Dựng, rồi chụp từng slide ở nhiều thời điểm và **tự nhìn ảnh**: chữ nhỏ, chữ chạm hình, rớt chữ, mảng trống, sai chính tả.
-6. Bấm thử hết bộ: tới, lui, vuốt, chọn nhanh, Chỉnh sửa rồi lưu và mở lại.
+5. Tìm 2–3 thiết kế thật cùng chủ đề để tham khảo cách sắp chữ, khoảng cách, màu; ghi học gì ở mẫu nào, không chép. Dựng, rồi chụp từng slide ở nhiều thời điểm và **tự nhìn ảnh**: chữ nhỏ, chữ chạm hình, rớt chữ, mảng trống, sai chính tả.
+6. Dùng skill `impeccable:impeccable` soát chữ, khoảng cách, chuyển động; sửa rồi chụp lại. Bấm thử hết bộ: tới, lui, vuốt, chọn nhanh, Chỉnh sửa rồi lưu và mở lại.
 7. Sửa xong mới gửi. Nói rõ phần nào đã kiểm, phần nào chưa.
 8. Góp ý mới của người dùng: ghi vào file này ngay trong phiên, commit và push.
 
@@ -97,3 +101,5 @@ Quy tắc cài thêm: chỉ đồ miễn phí, đọc nội dung và kiểm ngu�
 Khung chạy được: `slide/hrv/` (`src.html` là slide, `dong.js` nhúng phông và thư viện thành một file, `chup.js` chụp theo mốc giây, `thu.js` bấm thử). Chạy `npm install` rồi `node dong.js`. Chép phần điều khiển (bước, vuốt, chọn slide, Chỉnh sửa, lưu); hình, màu, hiệu ứng phải làm mới. Khung hiện chỉ có một slide, bộ nhiều slide phải mở rộng phần chuyển slide. Hình SVG phủ toàn khung phải đặt `pointer-events:none`, không thì che nút bấm.
 
 Khung cũ và kho mẫu (`frontend-slides`, 67 phong cách, nền động, infographic) nằm trong skill `lam-slide` trên máy tính người dùng, chưa có ở đây. Muốn dùng thì người dùng gửi thư mục đó sau khi bỏ dữ liệu nội bộ.
+
+Bộ thiết kế người dùng gửi clip giới thiệu (26/12/2026): Impeccable đã có và dùng ở bước 6. Emil Kowalski (`emilkowalski/skills`, chuyển động mượt) và Taste (`Leonxlnx/taste-skill`, bắt tham khảo thiết kế thật) chưa cài, chưa đọc được mã nguồn từ cloud; ý chính đã đưa vào mục 4 và bước 5.

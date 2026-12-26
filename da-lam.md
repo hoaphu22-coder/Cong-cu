@@ -10,6 +10,8 @@ Từ 27/12/2026, dòng mới ghi thêm vào cột "Kiểu hình": trường phá
 | Vì sao bẻ khớp kêu rắc? (bản nhẹ, chờ góp ý; giọng nam Adam) | 3D bóng, viền sáng, sàn phản chiếu, tia lửa, sóng xung kích | Phòng lab tối, mỗi ý một màu nền; bạn xương Cốt đội nón đỏ | Chữ trắng viền đậm, từ đang đọc phóng to phát sáng vàng | Rủ người xem đứng dậy vươn vai nghe "rắc" |
 | Tháng 12 của banker, kênh Chuyện Banker (bản nhẹ, chưa xuất 1080p; giọng Mỹ Duyên) | 3D hoạt hình ấm, nhân vật gốc của kênh phồng thành 3D, chữ khối nện xuống, phím máy tính bay, ba khung chia ngang, pháo hoa | Phòng giao dịch ngày, chiều, đêm; bến biển pháo hoa | Chữ trắng viền xanh đậm, từ chưa đọc mờ, từ đang đọc nảy nhẹ | Queenie hỏi nhỏ "Tháng mười hai của bạn, bận cỡ nào?" |
 | Ông già và biển cả, kênh sách (bản nhẹ, chờ góp ý; giọng Mỹ Duyên) | Tranh minh họa phẳng nhiều lớp, hạt giấy, chữ có chân | Biển bình minh, đêm, hoàng hôn, tím; bàn gỗ có cuốn sách | Chữ kem, nét gạch chân đỏ chạy theo chữ đang đọc | Gấp sách lại, hỏi "có lần nào bạn về tay không, mà vẫn thấy mình không thua?" |
+| Ngáp lây, kênh 1.000 câu hỏi (đoạn mẫu 10 giây, chờ góp ý; giọng Mỹ Duyên) | 3D đồ chơi bóng, đồ vật có mắt; máy chui qua miệng đang ngáp sang thế giới khác, lặp vô tận | Bếp gạch xanh ngọc đêm, hẻm cam tím, phòng đỏ có vali xanh | Chữ kem viền mận, chữ "ngáp" há dài ra | "Còn bạn?" rồi quay về nồi cơm |
+| Mèo ngủ trưa trên võng (thử AI tạo video của Canva, 10 giây, không lời) | 3D lông mịn cỡ phim hoạt hình | Sân nhà quê, hai cây xoài, đất đỏ, trưa nắng | Không | Nón lá rơi lên đầu, mèo ôm xoài ngủ tiếp |
 
 ## Đã làm trên máy tính, đừng lặp lại
 | Clip | Kiểu hình đã dùng |
