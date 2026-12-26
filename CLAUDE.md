@@ -17,7 +17,7 @@ Hình:
 - Vật phải dễ nhận ra, màu đúng thực tế.
 - Không lặp hiệu ứng ánh sáng lướt từ trái sang.
 - Người dùng muốn 3D "xịn xò nhiều hiệu ứng", đã chê ý tưởng sách giấy dựng nổi. Bộ hiệu ứng dùng lại được: `xuong-khop/lab.js` (sàn phản chiếu, viền sáng, tia lửa, đường hầm sáng). Kiểu hình vẫn phải khác clip trước.
-- Nhân vật người phải cân đối: đầu khoảng 1/5 chiều cao, tóc có từng lọn và sợi, vai eo chân rõ. Bị chê: tóc như đội nón, thân như cái bình, "đầu to bất thường". Dùng lại nhân vật ở `banker-thang-12/do.js`. Dựng nhân vật mới thì gửi hình cho người dùng xem trước khi dựng cả clip.
+- Nhân vật có sẵn (Queenie, chị Út, anh Hùng): lấy đúng hình cũ của kênh, đồ lại từng nét rồi phồng thành 3D như `banker-thang-12/bup.js`. Không tự vẽ kiểu mới: người dùng đã chê bốn lần "xấu", "đầu to bất thường", "không giống". Gửi hình nhân vật cho người dùng duyệt trước khi dựng cả clip.
 - Kênh "Chuyện Banker": nhân vật chính Queenie (tóc nâu cột lệch, hoa trắng, vest xanh, nơ đỏ, bảng tên), giọng Mỹ Duyên. Không nêu tên ngân hàng, lãi suất; không có cảnh khách tặng quà nhân viên; không ghi số tập. Nhắc xin duyệt truyền thông trước khi đăng.
 
 Chữ:
