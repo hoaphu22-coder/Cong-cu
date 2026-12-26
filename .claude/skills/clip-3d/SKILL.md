@@ -84,6 +84,15 @@ Lỗi AI tạo video hay mắc, phải soát từng khung: vật chính biến m
 
 Công cụ OpenMotion (`nexu-io/openmotion`, người dùng gửi clip giới thiệu): phần mềm miễn phí, tách video mẫu thành từng cảnh rồi dựng lại bằng HTML. Hợp với clip chữ, biểu đồ, giới thiệu sản phẩm; không tạo được nhân vật hoạt hình mịn như phim. Chưa cài. Các mô hình tạo ảnh, video đi kèm tính tiền riêng.
 
+## Nhân vật dựng bằng mã đứng trong ảnh Canva (mẫu: `banker-chuyen-tien/`)
+Cách làm khi người dùng muốn thêm ảnh Canva cho đẹp mà nhân vật vẫn phải đúng hình gốc của kênh:
+- Tạo ảnh là tốn hạn mức: hỏi đúng số ảnh, được đồng ý mới làm. Ảnh nên trống giữa, sàn rộng, góc nhìn thẳng tầm mắt, không người, không chữ.
+- Bản tải trực tiếp chỉ có ảnh nhỏ. Lấy ảnh to: sao một trang từ mẫu sẵn có, thay ảnh vào, rồi `export-design`.
+- `mau.py` đổi tông ảnh theo bảng sắc độ, khỏi tạo lại ảnh.
+- `phong.js` chiếu ảnh lên khối phòng (sàn, trần, tường), nên máy quay đi thật vào trong ảnh, nhân vật có bóng và phản chiếu trên sàn. Phải dò đường chân trời của ảnh (`yh`), không thì nhân vật như đứng lơ lửng.
+- `maybay.js` gấp tờ giấy thành máy bay từng nếp, mở ngược lại được. `bang.js` là bảng lật chữ sân bay. Kính lúp phóng chữ thật nằm trong `scene.js`. Các thứ này đã dùng rồi, clip sau phải nghĩ cái khác.
+- Mắt kiểu `to` của nhân vật nhìn trợn, dùng `mo` và nhướn mày.
+
 ## Máy quay điện ảnh (mẫu: `dom-dom/`)
 - `dom-dom/may.js` dùng lại được cho clip khác: gộp 10 khung con mỗi khung để có nhòe chuyển động và xóa phông thật, tỏa sáng, chỉnh màu. Mỗi cảnh trả về vị trí máy, điểm nhìn, điểm nét, khẩu độ, lóe và `up` (đẩy hình lên chừa chỗ phụ đề).
 - Chuyển cảnh: lao xuyên vào vật rồi ra thế giới khác, lia nhanh cùng chiều ở hai đầu chỗ cắt, đổi nét xa gần, cẩu máy. Mỗi kiểu một lần, có lý do theo lời.
