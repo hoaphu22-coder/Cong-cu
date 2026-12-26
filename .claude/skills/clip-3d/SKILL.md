@@ -97,6 +97,8 @@ Cách dẫn chuyện của clip Xuân Diệu, có mốc giây:
 - Nối chặng bằng câu hỏi hoặc hình ảnh cũ: muốn buộc gió, sau lại gửi hương cho gió (241–248).
 - 362 trở đi: trả lời câu hỏi mở đầu, quay lại hình ảnh đầu tiên (374). Giọng điềm tĩnh, không hô hào.
 Hình: vật lớn chi tiết cao chiếm nửa khung, chữ Lora lớn kem và vàng ở nửa kia, nhãn nhỏ in hoa, phụ đề nghiêng đậm in hoa có chữ đang đọc màu vàng, hạt bay, máy trôi chậm. Tránh cháy sáng và màu gắt: hạ đèn khi dùng `may.js`.
+Cách làm (`kenh-sach/`): `PY=<tạm>/v/bin/python bash lam.sh <tạm>/ra <ra.mp4>`, 41 giây ở 720p mất khoảng 5 phút; `bash chup.sh <tạm> <lưới.jpg> "1 5 9"` chụp thử. `scene.js` có bánh răng, đồng hồ áp suất, sách mở lật trang, sảnh vòm hoa, bàn tay búp bê ngà khớp vàng, nữ thần vàng nhìn nghiêng.
+Bài học: hình phải đúng cả chi tiết của lời ("tóc mái phía trước, sau đầu trơn" thì không được là chùm tóc bay phía sau). Lời nói "tay còn trống" thì tay phải trống đúng lúc đó. Vàng kim loại chói là do phản chiếu: xoay `environmentRotation`, đừng chỉ hạ đèn. Kiểu này chuyển cảnh bằng hòa chồng 0,55 giây kèm đẩy nhẹ, không chớp đen.
 
 ### Tranh phẳng kênh sách (`ong-gia-bien-ca/`, bị chê không hiện đại, chỉ dùng lại đồ nghề)
 Học từ clip Xuân Diệu (407 giây, khổ ngang, 33 lần cắt, trung bình 12 giây một cảnh):
