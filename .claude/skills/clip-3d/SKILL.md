@@ -35,6 +35,12 @@ Chạy trong thư mục `3d/`; đặt `OUT` là thư mục tạm.
 - Xuất phim: `OUT=<tạm> node render.js`
 - Khổ dọc TikTok: đổi `1920, 1080` và `16 / 9` trong `scene.js`, đổi cỡ canvas trong `index.html`, rồi đặt lại góc máy cho khung dọc.
 
+### Bài học từ clip xương khớp
+- Hai khối tròn cạnh nhau dễ bị nhìn thành mông hoặc ngực. Xương lớn dựng bằng `LatheGeometry` liền khối, không ghép quả cầu.
+- Vật che chở hay va chạm phải có hình riêng của thứ được nói tới (não, tim, phổi), không chỉ có nhãn chữ.
+- Chớp sáng chuyển cảnh không quá khoảng 60%, để không có khung trắng kín.
+- Hàm hiệu ứng phải gọi trước mọi `return` sớm, không thì hiện sai khi xuất song song.
+
 ## Giọng đọc và nhạc
 - Người dùng có gửi file giọng thì dùng file đó. Không có thì tạo bằng VieNeu, mặc định giọng `Mỹ Duyên` (nữ, miền Nam). Người dùng muốn giọng nam: dùng `Hải Đăng` (sáng, nhanh) hoặc `Adam` (trầm, nhiều nhấn nhá), người dùng đã chọn; đừng dùng `Đức Trí` (bị chê buồn ngủ). Viết câu bằng dấu ! để đọc tươi hơn, thu 6 lượt mỗi câu rồi lấy lượt máy nghe rõ nhất; Hải Đăng hay nuốt "rượu bia", "gan B" nên thu riêng câu đó. Số và chữ viết tắt viết theo cách đọc.
 - Cài một lần mỗi phiên cloud: `python3 -m venv <tạm>/v && <tạm>/v/bin/pip install -q vieneu`

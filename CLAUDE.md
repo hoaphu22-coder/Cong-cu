@@ -16,6 +16,7 @@ Hình:
 - Hình phải ăn khớp với lời đang đọc và người xem hiểu ngay vì sao có nó.
 - Vật phải dễ nhận ra, màu đúng thực tế.
 - Không lặp hiệu ứng ánh sáng lướt từ trái sang.
+- Người dùng muốn 3D "xịn xò nhiều hiệu ứng", đã chê ý tưởng sách giấy dựng nổi. Bộ hiệu ứng dùng lại được: `xuong-khop/lab.js` (sàn phản chiếu, viền sáng, tia lửa, đường hầm sáng). Kiểu hình vẫn phải khác clip trước.
 
 Chữ:
 - Phụ đề đặt thấp, khớp lời, không che nhân vật, không chữ nào đè chữ nào.
