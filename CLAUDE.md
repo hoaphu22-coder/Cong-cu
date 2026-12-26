@@ -59,5 +59,7 @@ Cách làm việc:
 - Repo có thể công khai: không đưa tài liệu ngân hàng, dữ liệu khách hàng, thông tin cá nhân vào đây. Clip cần những thứ đó thì nói người dùng làm trên máy tính.
 - Clip nào cũng cho một Claude thứ hai (agent mới, không kể cho nó cách mình đã làm) soát độc lập trước khi giao: lượt một soát lời, tra nguồn trên mạng, làm trước khi tạo giọng; lượt hai soát khung hình đã xuất. Người dùng đã đồng ý việc này, không cần hỏi lại. Báo cho người dùng nó bắt được lỗi gì, đã sửa gì.
 - Không gửi bản nhẹ khi Claude thứ hai chưa soát xong. Thứ tự bắt buộc: xuất bản nhẹ, Claude thứ hai soát thật kỹ cả clip (đối chiếu từng lời dặn ở trên, từng cảnh, cả người và đồ ở nền), sửa hết lỗi, xuất lại, soát chéo lại bản mới; sạch lỗi mới gửi. Người dùng hối "xong thì gửi" vẫn phải soát xong trước, chỉ báo giờ xong. Người dùng đã bực vì nhận bản còn lỗi rồi mới nghe sửa thêm.
+- Soát chéo tối đa hai lượt trên bản nhẹ, rồi gửi. Người dùng đã bực: "Soát thì soát 1-2 lần thôi. Sao ko rà hết trong các lần đầu". Lượt một phải bắt hết: xem khung lớn từng cảnh, phóng to mọi chỗ tay cầm đồ và chỗ chuyển cảnh, trước khi xuất cả clip. Lượt hai chỉ kiểm chỗ đã sửa. Còn lỗi nhỏ thì gửi và nói rõ.
+- Báo giờ xong là giờ người dùng cầm được clip, tính đủ xuất, soát, sửa, xuất lại. Không báo riêng giờ xuất. Clip 60 giây: mỗi lần xuất khoảng 13 phút, mỗi lượt soát khoảng 3–5 phút.
 - Chỉ xuất 1080p khi người dùng bảo, và chỉ từ đúng bản nhẹ họ đã xem. Có sửa gì sau bản đó thì gửi lại bản nhẹ trước.
 - Giao clip xong: thêm một dòng vào `da-lam.md`.
