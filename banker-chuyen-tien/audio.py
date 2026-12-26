@@ -91,7 +91,7 @@ for k, t, v, p in ev["fx"]:
     elif k == "sap": thud(t, .5); add(fx, t, bell(60, .5), .14)
     elif k == "roi": slide(t, 1400, 500, max(.2, v), .07)
     elif k == "tich": add(fx, t, wood(1900), .2); add(fx, t + .03, bell(84 + int(p * 14), .4), .1 * v)
-    elif k == "cat": q = tt(max(.3, v)); u = q / q[-1]; add(fx, t, noise(q[-1] + 1 / SR, 150, 3800)[:len(q)] * u ** 2.6, .24); add(fx, t, sweep(140, 620, q[-1] + 1 / SR)[:len(q)] * u ** 2, .05)
+    elif k == "cat": q = tt(max(.3, v)); u = q / q[-1]; add(fx, t, noise(q[-1] + 1 / SR, 150, 3800)[:len(q)] * u ** 2.6, .17); add(fx, t, sweep(140, 620, q[-1] + 1 / SR)[:len(q)] * u ** 2, .05)
     elif k == "gio": q = tt(v); add(fx, t, noise(v, 200, 1500)[:len(q)] * np.sin(np.pi * q / v) ** .7, .3)
     elif k == "dapnhe": giay(t, .2, .2); pop(t, 480, .1)
     elif k == "nhan": add(fx, t, bell(84, .7), .17 * v); add(fx, t + .11, bell(91, .8), .17 * v)
