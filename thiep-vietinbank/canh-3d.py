@@ -196,8 +196,8 @@ z=zmin
 while z<=zmax+.1:
     seg=sil.intersection(LineString([(-999,min(max(z,zmin+.05),zmax-.05)),(999,min(max(z,zmin+.05),zmax-.05))]))
     for g in (seg.geoms if hasattr(seg,'geoms') else [seg]):
-        if g.length<1: continue
-        x0,_,x1,_=g.bounds; x0-=.1; x1+=.1; i=len(V); D2=dep+.5
+        if g.length<6: continue
+        x0,_,x1,_=g.bounds; x0+=2.2; x1-=2.2; i=len(V); D2=dep+.5
         for zz in (z-.45,z+.45):
             for (lx,ly) in ((x0,-D2),(x1,-D2),(x1,D2),(x0,D2)): V.append((XC+lx*c9-ly*s9,YC+lx*s9+ly*c9,9+zz))
         Fc+=[(i,i+3,i+2,i+1),(i+4,i+5,i+6,i+7)]+[(i+a,i+(a+1)%4,i+4+(a+1)%4,i+4+a) for a in range(4)]
@@ -208,7 +208,7 @@ for off,r,m,dy in ((.8,2.5,WHITE,-dep-.6),(-3.2,.55,CY,-dep-1.2),(.6,1.6,WHITE,d
     s2=sil.buffer(off)
     for g in (s2.geoms if hasattr(s2,'geoms') else [s2]):
         for rg in [g.exterior,*g.interiors]:
-            tube([(XC+a*c9-dy*s9,YC+a*s9+dy*c9,9+b) for a,b in rg.coords],r,m)
+            tube([(XC+a*c9-dy*s9,YC+a*s9+dy*c9,9+b) for a,b in rg.simplify(.12).coords],r,m)
 prism(sc(Point(XC,YC).buffer(1,64),112,34),4.9,9,WHITE)
 
 # ---------- city ----------
