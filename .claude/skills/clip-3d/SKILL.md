@@ -80,6 +80,7 @@ Từ hai clip hoạt hình hài công sở (ngủ trưa 56 giây, trễ giờ l�
 - Canva đã kết nối có công cụ tạo video AI (mỗi lần 5–15 giây, có kiểu hoạt hình, nhận ảnh nhân vật làm mẫu). Dùng là tốn hạn mức AI của người dùng: phải hỏi và được đồng ý từng lần, không tự chạy.
 
 Đã thử Canva một lần (26/12/2026, mèo ngủ trưa trên võng, 10 giây): lông, ánh sáng, sân nhà Việt Nam cỡ phim hoạt hình, khoảng 1–2 phút là xong, bản tải về 768×1344. Cách ra lệnh hiệu quả: tự tạo ảnh mẫu nhân vật và bối cảnh, 3 cảnh, mỗi cảnh một hành động và một cú máy, kiểu `3d-render`, động cơ `h3max`. Tiếng nhỏ (-23,6 LUFS), phải chỉnh lên -14. Tải file cần mạng `media.canva.com` (đã mở).
+Lỗi AI tạo video hay mắc, phải soát từng khung: vật chính biến mất rồi tự hiện, đồ rơi còn dính dây, nhân vật và đồ đạc đổi dáng giữa các cảnh, khung nát sát chỗ cắt. Sửa bằng cắt dựng trước, khỏi tạo lại: bỏ khung nát, lấy vật từ khung nét ghép vào đường rơi, xóa dây bằng nền trung vị, nối chồng tiếng ở chỗ cắt (mẫu: `meo-trua-xoai/sua.py`). Khi ra lệnh nên tả rõ vật chính ở đâu trong từng cảnh.
 
 Công cụ OpenMotion (`nexu-io/openmotion`, người dùng gửi clip giới thiệu): phần mềm miễn phí, tách video mẫu thành từng cảnh rồi dựng lại bằng HTML. Hợp với clip chữ, biểu đồ, giới thiệu sản phẩm; không tạo được nhân vật hoạt hình mịn như phim. Chưa cài. Các mô hình tạo ảnh, video đi kèm tính tiền riêng.
 
