@@ -72,6 +72,7 @@ for k, t, v, p in ev["fx"]:
     elif k == "vut": whoosh(t, .46, .34 * v)
     elif k == "soat": [giay(t + i * .075, .16 * v) for i in range(6)]
     elif k == "cua": add(fx, t, sweep(140, 90, .2) * np.exp(-tt(.2) * 14), .4 * v); whoosh(t + .1, .5, .22 * v, 200, 2200)
+    elif k == "go": [add(fx, t + i * .075 + .02 * rng.random(), wood(1500 + 900 * rng.random()), (.10 + .06 * rng.random()) * v) for i in range(int(p * 13) or 13)]
     elif k == "phich": thud(t, .45 * v)
     elif k == "chan": add(fx, t, wood(260 + 90 * rng.random()), .28 * v, p)
     elif k == "demtien": [giay(t + i * .034, .15 * v, .04) for i in range(26)]; add(fx, t, sweep(180, 260, .9) * np.minimum(1, (.9 - tt(.9)) / .1), .05 * v); add(fx, t + .95, bell(88, .5), .12 * v)
